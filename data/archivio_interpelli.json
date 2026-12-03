@@ -1,7 +1,7 @@
 {
  "_cos_e": "Tutti gli interpelli che questo progetto ha visto sul sito, anche quelli che il sito ha poi cancellato. Lo aggiorna il robot da solo.",
- "aggiornato": "2026-12-03T05:51:26+01:00",
- "quanti": 5436,
+ "aggiornato": "2026-12-03T10:57:56+01:00",
+ "quanti": 5437,
  "interpelli": [
   {
    "id": "bccf8c0a8b29",
@@ -351,6 +351,28 @@
    "stato": "chiuso",
    "data_scadenza": "2026-09-11",
    "data_scadenza_testo": "11/09/2026",
+   "note_cancellazione": "",
+   "data_cancellazione": null,
+   "scaduto": false
+  },
+  {
+   "id": "d2d4f2a08ccb",
+   "codice_scuola": "TOIC8B9003",
+   "scuola": "MATTEOTTI_PELLICO",
+   "classe": "ADEE",
+   "classe_nome": "Sostegno primaria",
+   "settore": "infanzia_primaria",
+   "sostegno": true,
+   "tipo_cattedra": "Interna",
+   "ore_spezzone": null,
+   "corso": "Diurno",
+   "durata": "Fino al 30 giugno",
+   "durata_tipo": "fino_30_giugno",
+   "data_interpello": "2026-12-03",
+   "data_interpello_testo": "03/12/2026",
+   "stato": "aperto",
+   "data_scadenza": "2026-12-04",
+   "data_scadenza_testo": "04/12/2026",
    "note_cancellazione": "",
    "data_cancellazione": null,
    "scaduto": false
