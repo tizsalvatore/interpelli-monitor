@@ -1,7 +1,7 @@
 {
  "_cos_e": "Tutti gli interpelli che questo progetto ha visto sul sito, anche quelli che il sito ha poi cancellato. Lo aggiorna il robot da solo.",
- "aggiornato": "2026-12-10T12:49:26+01:00",
- "quanti": 5470,
+ "aggiornato": "2026-12-10T12:59:32+01:00",
+ "quanti": 5471,
  "interpelli": [
   {
    "id": "bccf8c0a8b29",
@@ -434,6 +434,28 @@
    "corso": "Diurno",
    "durata": "Fino al 30 giugno",
    "durata_tipo": "fino_30_giugno",
+   "data_interpello": "2026-12-10",
+   "data_interpello_testo": "10/12/2026",
+   "stato": "aperto",
+   "data_scadenza": "2026-12-11",
+   "data_scadenza_testo": "11/12/2026",
+   "note_cancellazione": "",
+   "data_cancellazione": null,
+   "scaduto": false
+  },
+  {
+   "id": "5c2af0960104",
+   "codice_scuola": "TOIC82500Q",
+   "scuola": "IC CONDOVE E SANT AMBROGIO",
+   "classe": "ADEE",
+   "classe_nome": "Sostegno primaria",
+   "settore": "infanzia_primaria",
+   "sostegno": true,
+   "tipo_cattedra": "Interna",
+   "ore_spezzone": null,
+   "corso": "Diurno",
+   "durata": "Disponibile fino a 10 giorni",
+   "durata_tipo": "dieci_giorni",
    "data_interpello": "2026-12-10",
    "data_interpello_testo": "10/12/2026",
    "stato": "aperto",
