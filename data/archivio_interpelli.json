@@ -1,7 +1,7 @@
 {
  "_cos_e": "Tutti gli interpelli che questo progetto ha visto sul sito, anche quelli che il sito ha poi cancellato. Lo aggiorna il robot da solo.",
- "aggiornato": "2026-12-10T12:28:44+01:00",
- "quanti": 5468,
+ "aggiornato": "2026-12-10T12:39:20+01:00",
+ "quanti": 5469,
  "interpelli": [
   {
    "id": "bccf8c0a8b29",
@@ -381,6 +381,28 @@
    "id": "f96462d3c464",
    "codice_scuola": "TOIC85400Q",
    "scuola": "ISTITUTO COMPRENSIVO DI VEROLENGO",
+   "classe": "ADEE",
+   "classe_nome": "Sostegno primaria",
+   "settore": "infanzia_primaria",
+   "sostegno": true,
+   "tipo_cattedra": "Interna",
+   "ore_spezzone": null,
+   "corso": "Diurno",
+   "durata": "Fino al 30 giugno",
+   "durata_tipo": "fino_30_giugno",
+   "data_interpello": "2026-12-10",
+   "data_interpello_testo": "10/12/2026",
+   "stato": "aperto",
+   "data_scadenza": "2026-12-11",
+   "data_scadenza_testo": "11/12/2026",
+   "note_cancellazione": "",
+   "data_cancellazione": null,
+   "scaduto": false
+  },
+  {
+   "id": "22d3ac286f55",
+   "codice_scuola": "TOIC82500Q",
+   "scuola": "IC CONDOVE E SANT AMBROGIO",
    "classe": "ADEE",
    "classe_nome": "Sostegno primaria",
    "settore": "infanzia_primaria",
