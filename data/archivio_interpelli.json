@@ -1,7 +1,7 @@
 {
  "_cos_e": "Tutti gli interpelli che questo progetto ha visto sul sito, anche quelli che il sito ha poi cancellato. Lo aggiorna il robot da solo.",
- "aggiornato": "2026-12-10T12:39:20+01:00",
- "quanti": 5469,
+ "aggiornato": "2026-12-10T12:49:26+01:00",
+ "quanti": 5470,
  "interpelli": [
   {
    "id": "bccf8c0a8b29",
@@ -351,6 +351,28 @@
    "stato": "chiuso",
    "data_scadenza": "2026-09-11",
    "data_scadenza_testo": "11/09/2026",
+   "note_cancellazione": "",
+   "data_cancellazione": null,
+   "scaduto": false
+  },
+  {
+   "id": "ea57f14803fe",
+   "codice_scuola": "TOIC886007",
+   "scuola": "Istituto Comprensivo di La Loggia",
+   "classe": "EEEE",
+   "classe_nome": "Primaria",
+   "settore": "infanzia_primaria",
+   "sostegno": false,
+   "tipo_cattedra": "Interna",
+   "ore_spezzone": null,
+   "corso": "Diurno",
+   "durata": "Supplenza Temporanea fino al 2026-12-22",
+   "durata_tipo": "temporanea",
+   "data_interpello": "2026-12-10",
+   "data_interpello_testo": "10/12/2026",
+   "stato": "aperto",
+   "data_scadenza": "2026-12-11",
+   "data_scadenza_testo": "11/12/2026",
    "note_cancellazione": "",
    "data_cancellazione": null,
    "scaduto": false
