@@ -1,6 +1,6 @@
 {
  "_cos_e": "Tutti gli interpelli che questo progetto ha visto sul sito, anche quelli che il sito ha poi cancellato. Lo aggiorna il robot da solo.",
- "aggiornato": "2026-12-12T13:26:49+01:00",
+ "aggiornato": "2026-12-13T05:07:34+01:00",
  "quanti": 5491,
  "interpelli": [
   {
@@ -370,7 +370,7 @@
    "durata_tipo": "temporanea",
    "data_interpello": "2026-12-11",
    "data_interpello_testo": "11/12/2026",
-   "stato": "aperto",
+   "stato": "chiuso",
    "data_scadenza": "2026-12-12",
    "data_scadenza_testo": "12/12/2026",
    "note_cancellazione": "",
@@ -392,7 +392,7 @@
    "durata_tipo": "temporanea",
    "data_interpello": "2026-12-11",
    "data_interpello_testo": "11/12/2026",
-   "stato": "aperto",
+   "stato": "chiuso",
    "data_scadenza": "2026-12-12",
    "data_scadenza_testo": "12/12/2026",
    "note_cancellazione": "",
@@ -502,7 +502,7 @@
    "durata_tipo": "fino_30_giugno",
    "data_interpello": "2026-12-11",
    "data_interpello_testo": "11/12/2026",
-   "stato": "aperto",
+   "stato": "chiuso",
    "data_scadenza": "2026-12-12",
    "data_scadenza_testo": "12/12/2026",
    "note_cancellazione": "",
