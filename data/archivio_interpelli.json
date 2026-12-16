@@ -1,7 +1,7 @@
 {
  "_cos_e": "Tutti gli interpelli che questo progetto ha visto sul sito, anche quelli che il sito ha poi cancellato. Lo aggiorna il robot da solo.",
- "aggiornato": "2026-12-16T13:10:56+01:00",
- "quanti": 5512,
+ "aggiornato": "2026-12-16T15:04:56+01:00",
+ "quanti": 5513,
  "interpelli": [
   {
    "id": "bccf8c0a8b29",
@@ -469,6 +469,28 @@
    "id": "23353b2d871b",
    "codice_scuola": "TOIC860003",
    "scuola": "IC MAPPANO",
+   "classe": "ADEE",
+   "classe_nome": "Sostegno primaria",
+   "settore": "infanzia_primaria",
+   "sostegno": true,
+   "tipo_cattedra": "Interna",
+   "ore_spezzone": null,
+   "corso": "Diurno",
+   "durata": "Fino al 30 giugno",
+   "durata_tipo": "fino_30_giugno",
+   "data_interpello": "2026-12-16",
+   "data_interpello_testo": "16/12/2026",
+   "stato": "aperto",
+   "data_scadenza": "2026-12-17",
+   "data_scadenza_testo": "17/12/2026",
+   "note_cancellazione": "",
+   "data_cancellazione": null,
+   "scaduto": false
+  },
+  {
+   "id": "e367dc8a6f6e",
+   "codice_scuola": "TOIC84600R",
+   "scuola": "I.C. PINEROLO V - CUMIANA",
    "classe": "ADEE",
    "classe_nome": "Sostegno primaria",
    "settore": "infanzia_primaria",
