@@ -30453,7 +30453,7 @@
     "cambi": 0,
     "linee": [
      {
-      "nome": "259",
+      "nome": "259A",
       "tipo": "BUS"
      }
     ]
@@ -30463,7 +30463,7 @@
     "km": 12.0
    },
    "errore": null,
-   "aggiornato": "2026-11-22"
+   "aggiornato": "2026-12-22"
   },
   "Strada Pecetto 34/H, 10023 Chieri, Italia": {
    "lat": 45.012996,
