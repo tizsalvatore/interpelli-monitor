@@ -2532,7 +2532,7 @@
     "km": 53.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Borgata Chiesa 8, 10040 Rubiana, Italia": {
    "lat": 45.1384309,
@@ -2541,20 +2541,20 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 362,
-    "km": 55.3,
+    "minuti": 392,
+    "km": 56.4,
     "cambi": 5,
     "linee": [
      {
-      "nome": "18",
+      "nome": "74",
       "tipo": "BUS"
      },
      {
-      "nome": "1435",
-      "tipo": "BUS"
+      "nome": "10",
+      "tipo": "TRAM"
      },
      {
-      "nome": "76",
+      "nome": "68",
       "tipo": "BUS"
      },
      {
@@ -2572,11 +2572,11 @@
     ]
    },
    "auto": {
-    "minuti": 40,
+    "minuti": 41,
     "km": 46.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Canton Arbore, 10015 Ivrea, Italia": {
    "lat": 45.43287,
@@ -2585,16 +2585,20 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 111,
-    "km": 76.9,
-    "cambi": 1,
+    "minuti": 125,
+    "km": 71.6,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "2",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
       "nome": "265",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "4154",
       "tipo": "BUS"
      }
     ]
@@ -2604,7 +2608,7 @@
     "km": 80.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Chieri Via Tamagnone, 10023 Chieri, Italia": {
    "lat": 45.0161602,
@@ -2613,26 +2617,26 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 89,
-    "km": 21.3,
+    "minuti": 68,
+    "km": 22.1,
     "cambi": 1,
     "linee": [
      {
-      "nome": "24",
+      "nome": "74",
       "tipo": "BUS"
      },
      {
-      "nome": "30",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
    "auto": {
-    "minuti": 25,
-    "km": 23.1
+    "minuti": 26,
+    "km": 24.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso B. Croce 26, 10135 Torino, Italia": {
    "lat": 45.0208814,
@@ -2656,7 +2660,7 @@
     "km": 2.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Beltramo N.14, 10020 Casalborgone, Italia": {
    "lat": 45.1298959,
@@ -2665,17 +2669,21 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 98,
-    "km": 42.8,
-    "cambi": 2,
+    "minuti": 5058,
+    "km": 100.3,
+    "cambi": 3,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "18",
+      "tipo": "BUS"
      },
      {
       "nome": "RV",
       "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "34",
+      "tipo": "BUS"
      },
      {
       "nome": "3107",
@@ -2688,7 +2696,7 @@
     "km": 46.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Cincinnato 121, 10151 Torino, Italia": {
    "lat": 45.098099,
@@ -2697,8 +2705,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 54,
-    "km": 11.9,
+    "minuti": 50,
+    "km": 11.6,
     "cambi": 1,
     "linee": [
      {
@@ -2706,7 +2714,7 @@
       "tipo": "SUBWAY"
      },
      {
-      "nome": "29",
+      "nome": "59",
       "tipo": "BUS"
      }
     ]
@@ -2716,7 +2724,7 @@
     "km": 12.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Cirie' 3/A, 10152 Torino, Italia": {
    "lat": 45.0844154,
@@ -2725,7 +2733,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 39,
+    "minuti": 37,
     "km": 8.5,
     "cambi": 1,
     "linee": [
@@ -2734,17 +2742,17 @@
       "tipo": "SUBWAY"
      },
      {
-      "nome": "46",
+      "nome": "49",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 24,
+    "minuti": 25,
     "km": 9.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Couver 24, 10059 Susa, Italia": {
    "lat": 45.1386258,
@@ -2753,7 +2761,7 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 100,
+    "minuti": 98,
     "km": 58.4,
     "cambi": 1,
     "linee": [
@@ -2768,11 +2776,11 @@
     ]
    },
    "auto": {
-    "minuti": 49,
+    "minuti": 50,
     "km": 68.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso D'Albertis 22, Torino, Italia": {
    "lat": 45.0607573,
@@ -2796,7 +2804,7 @@
     "km": 6.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso D'Azeglio 53, 10015 Ivrea, Italia": {
    "lat": 45.46779,
@@ -2805,13 +2813,13 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 124,
-    "km": 82.1,
+    "minuti": 112,
+    "km": 66.1,
     "cambi": 1,
     "linee": [
      {
-      "nome": "2",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
       "nome": "265",
@@ -2820,11 +2828,11 @@
     ]
    },
    "auto": {
-    "minuti": 58,
-    "km": 84.7
+    "minuti": 59,
+    "km": 84.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Fiume 77, 10046 Poirino, Italia": {
    "lat": 44.9206325,
@@ -2844,11 +2852,11 @@
     ]
    },
    "auto": {
-    "minuti": 22,
+    "minuti": 23,
     "km": 23.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Francia 349, 10093 Collegno, Italia": {
    "lat": 45.0712272,
@@ -2872,11 +2880,11 @@
     ]
    },
    "auto": {
-    "minuti": 21,
+    "minuti": 22,
     "km": 26.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Giulio Cesare 26, 10152 Torino, Italia": {
    "lat": 45.0830384,
@@ -2886,7 +2894,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 45,
-    "km": 8.6,
+    "km": 8.3,
     "cambi": 0,
     "linee": [
      {
@@ -2896,11 +2904,11 @@
     ]
    },
    "auto": {
-    "minuti": 23,
-    "km": 8.9
+    "minuti": 24,
+    "km": 8.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Grosseto N. 112, 10148 Torino, Italia": {
    "lat": 45.1048392,
@@ -2909,7 +2917,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 67,
+    "minuti": 64,
     "km": 13.5,
     "cambi": 0,
     "linee": [
@@ -2920,11 +2928,11 @@
     ]
    },
    "auto": {
-    "minuti": 30,
+    "minuti": 31,
     "km": 11.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Italia 15, 10090 Castagneto Po, Italia": {
    "lat": 45.1608722,
@@ -2956,7 +2964,7 @@
     "km": 62.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Italia 34, 10080 San Benigno Canavese, Italia": {
    "lat": 45.2257246,
@@ -2965,26 +2973,22 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 89,
-    "km": 30.8,
-    "cambi": 1,
+    "minuti": 68,
+    "km": 28.9,
+    "cambi": 0,
     "linee": [
      {
-      "nome": "24",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "3133",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
    "auto": {
-    "minuti": 40,
+    "minuti": 41,
     "km": 54.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Italia 4, 10040 Piobesi Torinese, Italia": {
    "lat": 44.9332701,
@@ -2994,7 +2998,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 38,
-    "km": 13.9,
+    "km": 13.2,
     "cambi": 0,
     "linee": [
      {
@@ -3008,7 +3012,7 @@
     "km": 18.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Laghi 79/A, 10090 Buttigliera Alta, Italia": {
    "lat": 45.069668,
@@ -3017,7 +3021,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 88,
+    "minuti": 87,
     "km": 32.9,
     "cambi": 2,
     "linee": [
@@ -3040,7 +3044,7 @@
     "km": 41.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Laghi 79/B, 10090 Buttigliera Alta, Italia": {
    "lat": 45.0693409,
@@ -3049,7 +3053,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 88,
+    "minuti": 87,
     "km": 33.6,
     "cambi": 2,
     "linee": [
@@ -3072,7 +3076,7 @@
     "km": 41.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Lombardia 98, 10151 Torino, Italia": {
    "lat": 45.0960397,
@@ -3081,7 +3085,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 47,
+    "minuti": 46,
     "km": 10.9,
     "cambi": 1,
     "linee": [
@@ -3100,7 +3104,7 @@
     "km": 10.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso M. D'Azeglio 53, 10015 Ivrea, Italia": {
    "lat": 45.46779,
@@ -3109,13 +3113,13 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 124,
-    "km": 82.1,
+    "minuti": 112,
+    "km": 66.1,
     "cambi": 1,
     "linee": [
      {
-      "nome": "2",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
       "nome": "265",
@@ -3124,11 +3128,11 @@
     ]
    },
    "auto": {
-    "minuti": 58,
-    "km": 84.7
+    "minuti": 59,
+    "km": 84.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Marconi 28, 10125 Torino, Italia": {
    "lat": 45.05545559999999,
@@ -3137,8 +3141,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 22,
-    "km": 4.5,
+    "minuti": 21,
+    "km": 4.3,
     "cambi": 0,
     "linee": [
      {
@@ -3152,7 +3156,7 @@
     "km": 4.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Matteotti 46, 10083 Favria, Italia": {
    "lat": 45.3316005,
@@ -3161,30 +3165,42 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 116,
-    "km": 43.0,
-    "cambi": 2,
+    "minuti": 199,
+    "km": 96.9,
+    "cambi": 5,
     "linee": [
      {
       "nome": "18",
       "tipo": "BUS"
      },
      {
-      "nome": "3092",
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "5143",
       "tipo": "BUS"
      },
      {
-      "nome": "3502",
+      "nome": "5137",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 54,
+    "minuti": 55,
     "km": 69.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Matteotti 6 Bis, 10121 Torino, Italia": {
    "lat": 45.0663102,
@@ -3204,11 +3220,11 @@
     ]
    },
    "auto": {
-    "minuti": 20,
-    "km": 6.1
+    "minuti": 21,
+    "km": 6.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Moncalieri 400, 10133 Torino, Italia": {
    "lat": 45.0252862,
@@ -3232,7 +3248,7 @@
     "km": 5.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Moncalieri 48, Torino, Italia": {
    "lat": 45.05627399999999,
@@ -3241,16 +3257,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 36,
-    "km": 6.4,
+    "minuti": 34,
+    "km": 6.1,
     "cambi": 1,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "18",
+      "tipo": "BUS"
      },
      {
-      "nome": "66",
+      "nome": "52",
       "tipo": "BUS"
      }
     ]
@@ -3260,7 +3276,7 @@
     "km": 5.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Monte Grappa 81, 10146 Torino, Italia": {
    "lat": 45.0830117,
@@ -3269,22 +3285,26 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 46,
-    "km": 10.6,
-    "cambi": 0,
+    "minuti": 45,
+    "km": 10.8,
+    "cambi": 1,
     "linee": [
      {
       "nome": "M1",
       "tipo": "SUBWAY"
+     },
+     {
+      "nome": "71",
+      "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 24,
+    "minuti": 25,
     "km": 10.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Nigra 43, 10015 Ivrea, Italia": {
    "lat": 45.4630557,
@@ -3293,17 +3313,21 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 116,
-    "km": 79.9,
-    "cambi": 1,
+    "minuti": 108,
+    "km": 65.8,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "2",
+      "nome": "18",
       "tipo": "BUS"
      },
      {
-      "nome": "265",
-      "tipo": "BUS"
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
@@ -3312,7 +3336,7 @@
     "km": 84.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Novara 26, 10152 Torino, Italia": {
    "lat": 45.0870455,
@@ -3322,7 +3346,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 46,
-    "km": 9.3,
+    "km": 9.0,
     "cambi": 0,
     "linee": [
      {
@@ -3332,11 +3356,11 @@
     ]
    },
    "auto": {
-    "minuti": 25,
+    "minuti": 26,
     "km": 9.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Orbassano 155, 10136 Torino, Italia": {
    "lat": 45.045784,
@@ -3345,7 +3369,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 35,
+    "minuti": 27,
     "km": 5.1,
     "cambi": 1,
     "linee": [
@@ -3364,7 +3388,7 @@
     "km": 4.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Orbassano 224/26, 10137 Torino, Italia": {
    "lat": 45.0420678,
@@ -3373,7 +3397,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 27,
+    "minuti": 26,
     "km": 4.8,
     "cambi": 0,
     "linee": [
@@ -3388,7 +3412,7 @@
     "km": 4.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Papa Giovanni XXIII 54, 10078 Venaria Reale, Italia": {
    "lat": 45.1250413,
@@ -3397,22 +3421,26 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 58,
-    "km": 17.7,
-    "cambi": 0,
+    "minuti": 52,
+    "km": 18.0,
+    "cambi": 1,
     "linee": [
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "11",
+      "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 25,
+    "minuti": 26,
     "km": 35.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Peschiera 380, 10139 Torino, Italia": {
    "lat": 45.0740351,
@@ -3432,11 +3460,11 @@
     ]
    },
    "auto": {
-    "minuti": 20,
+    "minuti": 21,
     "km": 8.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Racconigi 29, 10139 Torino, Italia": {
    "lat": 45.0717524,
@@ -3456,11 +3484,11 @@
     ]
    },
    "auto": {
-    "minuti": 19,
+    "minuti": 20,
     "km": 7.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Regina Margherita 43, 10124 Torino, Italia": {
    "lat": 45.0711387,
@@ -3470,7 +3498,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 39,
-    "km": 7.3,
+    "km": 7.0,
     "cambi": 0,
     "linee": [
      {
@@ -3480,11 +3508,11 @@
     ]
    },
    "auto": {
-    "minuti": 18,
+    "minuti": 19,
     "km": 7.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Regio Parco 19, 10152 Torino, Italia": {
    "lat": 45.0770644,
@@ -3493,8 +3521,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 41,
-    "km": 7.5,
+    "minuti": 39,
+    "km": 7.0,
     "cambi": 0,
     "linee": [
      {
@@ -3504,11 +3532,11 @@
     ]
    },
    "auto": {
-    "minuti": 23,
+    "minuti": 24,
     "km": 9.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Roma N.4, 10082 Cuorgnè, Italia": {
    "lat": 45.39015120000001,
@@ -3517,9 +3545,9 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 135,
-    "km": 52.8,
-    "cambi": 2,
+    "minuti": 151,
+    "km": 87.4,
+    "cambi": 4,
     "linee": [
      {
       "nome": "18",
@@ -3530,7 +3558,15 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "5137",
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "5143",
       "tipo": "BUS"
      }
     ]
@@ -3540,7 +3576,7 @@
     "km": 82.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Sacchirone 20, 10022 Carmagnola, Italia": {
    "lat": 44.8477492,
@@ -3549,22 +3585,22 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 61,
-    "km": 24.5,
+    "minuti": 45,
+    "km": 26.2,
     "cambi": 0,
     "linee": [
      {
-      "nome": "259A",
-      "tipo": "BUS"
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
    "auto": {
-    "minuti": 21,
+    "minuti": 22,
     "km": 24.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Sacchirone 26, 10022 Carmagnola, Italia": {
    "lat": 44.8477916,
@@ -3573,13 +3609,13 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 61,
-    "km": 24.3,
+    "minuti": 46,
+    "km": 26.3,
     "cambi": 0,
     "linee": [
      {
-      "nome": "259",
-      "tipo": "BUS"
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
@@ -3588,7 +3624,7 @@
     "km": 24.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Sacchirone 47, 10022 Carmagnola, Italia": {
    "lat": 44.8487435,
@@ -3597,22 +3633,22 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 61,
-    "km": 24.3,
+    "minuti": 48,
+    "km": 26.4,
     "cambi": 0,
     "linee": [
      {
-      "nome": "259",
-      "tipo": "BUS"
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
    "auto": {
-    "minuti": 20,
+    "minuti": 21,
     "km": 24.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Sebastopoli 258, 10137 Torino, Italia": {
    "lat": 45.0480999,
@@ -3621,12 +3657,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 36,
-    "km": 5.8,
-    "cambi": 0,
+    "minuti": 31,
+    "km": 5.9,
+    "cambi": 1,
     "linee": [
      {
       "nome": "2",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "62",
       "tipo": "BUS"
      }
     ]
@@ -3636,7 +3676,7 @@
     "km": 4.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Sicilia 24, 10133 Torino, Italia": {
    "lat": 45.0418385,
@@ -3656,11 +3696,11 @@
     ]
    },
    "auto": {
-    "minuti": 8,
+    "minuti": 9,
     "km": 3.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Sicilia 40, 10133 Torino, Italia": {
    "lat": 45.040565,
@@ -3684,7 +3724,7 @@
     "km": 3.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Svizzera 59/61, 10143 Torino, Italia": {
    "lat": 45.081508,
@@ -3708,7 +3748,7 @@
     "km": 9.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Toscana 88, 10149 Torino, Italia": {
    "lat": 45.0981523,
@@ -3717,7 +3757,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 61,
+    "minuti": 59,
     "km": 11.6,
     "cambi": 0,
     "linee": [
@@ -3732,7 +3772,7 @@
     "km": 11.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Vercelli 141/6, 10155 Torino, Italia": {
    "lat": 45.0980772,
@@ -3741,7 +3781,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 37,
+    "minuti": 38,
     "km": 11.7,
     "cambi": 1,
     "linee": [
@@ -3756,11 +3796,11 @@
     ]
    },
    "auto": {
-    "minuti": 30,
-    "km": 11.7
+    "minuti": 31,
+    "km": 11.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Vercelli 141/8, 10155 Torino, Italia": {
    "lat": 45.0979678,
@@ -3769,7 +3809,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 35,
+    "minuti": 36,
     "km": 11.6,
     "cambi": 1,
     "linee": [
@@ -3784,11 +3824,11 @@
     ]
    },
    "auto": {
-    "minuti": 30,
+    "minuti": 31,
     "km": 11.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Corso Vercelli 157, 10155 Torino, Italia": {
    "lat": 45.0987851,
@@ -3797,7 +3837,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 38,
+    "minuti": 39,
     "km": 11.8,
     "cambi": 1,
     "linee": [
@@ -3812,11 +3852,11 @@
     ]
    },
    "auto": {
-    "minuti": 30,
+    "minuti": 31,
     "km": 11.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Fraz. Ducco 8, 10050 Chianocco, Italia": {
    "lat": 45.1482362,
@@ -3825,7 +3865,7 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 114,
+    "minuti": 113,
     "km": 51.5,
     "cambi": 2,
     "linee": [
@@ -3844,11 +3884,11 @@
     ]
    },
    "auto": {
-    "minuti": 43,
+    "minuti": 44,
     "km": 61.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Fraz. San Giuseppe, 10050 Giaglione, Italia": {
    "lat": 45.1394428,
@@ -3857,8 +3897,8 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 142,
-    "km": 62.2,
+    "minuti": 143,
+    "km": 61.6,
     "cambi": 2,
     "linee": [
      {
@@ -3870,7 +3910,7 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "286",
+      "nome": "274",
       "tipo": "BUS"
      }
     ]
@@ -3880,7 +3920,7 @@
     "km": 72.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Frazione Are', 10010 Caluso, Italia": {
    "lat": 45.2854843,
@@ -3889,30 +3929,30 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 86,
-    "km": 44.1,
+    "minuti": 88,
+    "km": 44.7,
     "cambi": 2,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
-      "nome": "SFM",
+      "nome": "RV",
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "3445",
-      "tipo": "BUS"
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
    "auto": {
-    "minuti": 47,
+    "minuti": 48,
     "km": 67.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Giulio Costa 5, 10040 Lombardore, Italia": {
    "lat": 45.2357308,
@@ -3921,7 +3961,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 93,
+    "minuti": 92,
     "km": 28.4,
     "cambi": 1,
     "linee": [
@@ -3936,11 +3976,11 @@
     ]
    },
    "auto": {
-    "minuti": 41,
+    "minuti": 42,
     "km": 58.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Largo La Loggia 51, 10134 Torino, Italia": {
    "lat": 45.0317332,
@@ -3964,7 +4004,7 @@
     "km": 2.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Largo Polonia 94, 10126 Torino, Italia": {
    "lat": 45.03643,
@@ -3988,7 +4028,7 @@
     "km": 2.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Localita' Ronzo 93, 10020 Verrua Savoia, Italia": {
    "lat": 45.15481,
@@ -3997,20 +4037,20 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 147,
-    "km": 50.9,
+    "minuti": 193,
+    "km": 51.8,
     "cambi": 3,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "35",
+      "tipo": "BUS"
      },
      {
       "nome": "RV",
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "3006",
+      "nome": "105",
       "tipo": "BUS"
      },
      {
@@ -4020,11 +4060,11 @@
     ]
    },
    "auto": {
-    "minuti": 62,
-    "km": 83.5
+    "minuti": 61,
+    "km": 83.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Localita' Ronzo, 10020 Verrua Savoia, Italia": {
    "lat": 45.1549557,
@@ -4033,20 +4073,20 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 147,
-    "km": 50.9,
+    "minuti": 193,
+    "km": 51.8,
     "cambi": 3,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "35",
+      "tipo": "BUS"
      },
      {
       "nome": "RV",
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "3006",
+      "nome": "105",
       "tipo": "BUS"
      },
      {
@@ -4056,11 +4096,11 @@
     ]
    },
    "auto": {
-    "minuti": 62,
-    "km": 83.5
+    "minuti": 61,
+    "km": 83.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Non Disponibile, 10050 Meana Di Susa, Italia": {
    "lat": 45.1221582,
@@ -4069,7 +4109,7 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 108,
+    "minuti": 105,
     "km": 58.8,
     "cambi": 1,
     "linee": [
@@ -4084,11 +4124,11 @@
     ]
    },
    "auto": {
-    "minuti": 51,
+    "minuti": 52,
     "km": 70.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "P.Le Di Vittorio 2, 10081 Castellamonte, Italia": {
    "lat": 45.3829612,
@@ -4097,24 +4137,20 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 127,
-    "km": 73.8,
-    "cambi": 3,
+    "minuti": 193,
+    "km": 82.5,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "18",
+      "nome": "35",
       "tipo": "BUS"
      },
      {
-      "nome": "SFM",
+      "nome": "RV",
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "3316",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "4108",
+      "nome": "5143",
       "tipo": "BUS"
      }
     ]
@@ -4124,7 +4160,7 @@
     "km": 76.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Abba 13, 10154 Torino, Italia": {
    "lat": 45.091228,
@@ -4133,26 +4169,22 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 57,
-    "km": 10.3,
-    "cambi": 1,
+    "minuti": 61,
+    "km": 12.0,
+    "cambi": 0,
     "linee": [
      {
       "nome": "18",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "8",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 25,
+    "minuti": 26,
     "km": 10.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Abba 9, 10154 Torino, Italia": {
    "lat": 45.0906848,
@@ -4161,16 +4193,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 58,
-    "km": 10.4,
-    "cambi": 1,
+    "minuti": 62,
+    "km": 12.0,
+    "cambi": 0,
     "linee": [
      {
       "nome": "18",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "8",
       "tipo": "BUS"
      }
     ]
@@ -4180,7 +4208,7 @@
     "km": 10.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Aldo Moro 1, 10042 Nichelino, Italia": {
    "lat": 44.9947394,
@@ -4189,8 +4217,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 31,
-    "km": 4.7,
+    "minuti": 33,
+    "km": 6.8,
     "cambi": 0,
     "linee": [
      {
@@ -4204,7 +4232,7 @@
     "km": 6.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Aldo Moro 3, 10061 Cavour, Italia": {
    "lat": 44.78516,
@@ -4212,35 +4240,13 @@
    "indirizzo_google": "Piazza Aldo moro, 3, 10061 Cavour TO, Italia",
    "precisione": "ROOFTOP",
    "approssimativo": false,
-   "mezzi": {
-    "minuti": 497,
-    "km": 66.6,
-    "cambi": 3,
-    "linee": [
-     {
-      "nome": "18",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "282",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "299T",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "112",
-      "tipo": "BUS"
-     }
-    ]
-   },
+   "mezzi": null,
    "auto": {
-    "minuti": 45,
+    "minuti": 46,
     "km": 48.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Amione, 10030 Vische, Italia": {
    "lat": 45.3354775,
@@ -4249,13 +4255,13 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 98,
-    "km": 53.5,
+    "minuti": 119,
+    "km": 54.6,
     "cambi": 2,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "35",
+      "tipo": "BUS"
      },
      {
       "nome": "RV",
@@ -4268,11 +4274,11 @@
     ]
    },
    "auto": {
-    "minuti": 56,
-    "km": 78.4
+    "minuti": 57,
+    "km": 83.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Antica Abazia 6, 10022 Carmagnola, Italia": {
    "lat": 44.872744,
@@ -4283,10 +4289,10 @@
    "mezzi": null,
    "auto": {
     "minuti": 22,
-    "km": 26.6
+    "km": 26.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Antica Abbazia 2, 10022 Carmagnola, Italia": {
    "lat": 44.87184999999999,
@@ -4300,7 +4306,7 @@
     "km": 26.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Caduti Liberta' 9, 10053 Bussoleno, Italia": {
    "lat": 45.1386814,
@@ -4309,7 +4315,7 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 89,
+    "minuti": 88,
     "km": 51.0,
     "cambi": 1,
     "linee": [
@@ -4328,7 +4334,7 @@
     "km": 60.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Cavour 2, 10080 Vistrorio, Italia": {
    "lat": 45.4410207,
@@ -4337,10 +4343,14 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 195,
-    "km": 76.9,
-    "cambi": 3,
+    "minuti": 197,
+    "km": 77.1,
+    "cambi": 4,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -4361,10 +4371,10 @@
    },
    "auto": {
     "minuti": 63,
-    "km": 88.6
+    "km": 88.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Cavour 4, 10053 Bussoleno, Italia": {
    "lat": 45.1369376,
@@ -4373,7 +4383,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 90,
+    "minuti": 89,
     "km": 51.1,
     "cambi": 1,
     "linee": [
@@ -4392,7 +4402,7 @@
     "km": 61.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Centrale 22, 10070 Ala Di Stura, Italia": {
    "lat": 45.3149555,
@@ -4402,11 +4412,11 @@
    "approssimativo": false,
    "mezzi": null,
    "auto": {
-    "minuti": 74,
+    "minuti": 75,
     "km": 80.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Comba 1, 10040 Almese, Italia": {
    "lat": 45.1150238,
@@ -4415,7 +4425,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 68,
+    "minuti": 75,
     "km": 31.5,
     "cambi": 2,
     "linee": [
@@ -4434,11 +4444,11 @@
     ]
    },
    "auto": {
-    "minuti": 31,
+    "minuti": 32,
     "km": 40.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Comunale 7, 10060 Scalenghe, Italia": {
    "lat": 44.8879282,
@@ -4448,7 +4458,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 45,
-    "km": 24.6,
+    "km": 26.8,
     "cambi": 0,
     "linee": [
      {
@@ -4458,11 +4468,11 @@
     ]
    },
    "auto": {
-    "minuti": 30,
-    "km": 32.1
+    "minuti": 31,
+    "km": 27.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Comunale, 10010 Bairo, Italia": {
    "lat": 45.3860915,
@@ -4471,16 +4481,16 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 98,
-    "km": 50.6,
+    "minuti": 140,
+    "km": 80.3,
     "cambi": 2,
     "linee": [
      {
-      "nome": "18",
+      "nome": "35",
       "tipo": "BUS"
      },
      {
-      "nome": "SFM",
+      "nome": "RV",
       "tipo": "HEAVY_RAIL"
      },
      {
@@ -4490,11 +4500,11 @@
     ]
    },
    "auto": {
-    "minuti": 53,
+    "minuti": 54,
     "km": 75.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza De Amicis 12, 10043 Orbassano, Italia": {
    "lat": 45.0080325,
@@ -4503,12 +4513,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 52,
-    "km": 11.8,
+    "minuti": 62,
+    "km": 14.3,
     "cambi": 1,
     "linee": [
      {
-      "nome": "43",
+      "nome": "74",
       "tipo": "BUS"
      },
      {
@@ -4522,7 +4532,7 @@
     "km": 13.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Del Comune 1, 10037 Torrazza Piemonte, Italia": {
    "lat": 45.2157789,
@@ -4550,7 +4560,7 @@
     "km": 67.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Del Popolo 8, 10090 Buttigliera Alta, Italia": {
    "lat": 45.0689704,
@@ -4559,7 +4569,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 93,
+    "minuti": 92,
     "km": 34.5,
     "cambi": 2,
     "linee": [
@@ -4582,7 +4592,7 @@
     "km": 38.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Della Fiera 1, 10040 Almese, Italia": {
    "lat": 45.1174082,
@@ -4591,40 +4601,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 73,
+    "minuti": 80,
     "km": 33.5,
-    "cambi": 2,
-    "linee": [
-     {
-      "nome": "M1",
-      "tipo": "SUBWAY"
-     },
-     {
-      "nome": "SFM",
-      "tipo": "HEAVY_RAIL"
-     },
-     {
-      "nome": "1068",
-      "tipo": "BUS"
-     }
-    ]
-   },
-   "auto": {
-    "minuti": 31,
-    "km": 41.9
-   },
-   "errore": null,
-   "aggiornato": "2026-11-25"
-  },
-  "Piazza Della Fiera 3/2, 10040 Almese, Italia": {
-   "lat": 45.11679789999999,
-   "lng": 7.396762799999999,
-   "indirizzo_google": "Piazza della Fiera, 3/2, 10040 Almese TO, Italia",
-   "precisione": "ROOFTOP",
-   "approssimativo": false,
-   "mezzi": {
-    "minuti": 74,
-    "km": 33.6,
     "cambi": 2,
     "linee": [
      {
@@ -4646,7 +4624,39 @@
     "km": 41.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
+  },
+  "Piazza Della Fiera 3/2, 10040 Almese, Italia": {
+   "lat": 45.11679789999999,
+   "lng": 7.396762799999999,
+   "indirizzo_google": "Piazza della Fiera, 3/2, 10040 Almese TO, Italia",
+   "precisione": "ROOFTOP",
+   "approssimativo": false,
+   "mezzi": {
+    "minuti": 81,
+    "km": 33.7,
+    "cambi": 2,
+    "linee": [
+     {
+      "nome": "M1",
+      "tipo": "SUBWAY"
+     },
+     {
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "1068",
+      "tipo": "BUS"
+     }
+    ]
+   },
+   "auto": {
+    "minuti": 32,
+    "km": 41.9
+   },
+   "errore": null,
+   "aggiornato": "2026-12-25"
   },
   "Piazza Della Repubblica 1, 10050 Chiusa Di San Michele, Italia": {
    "lat": 45.1042467,
@@ -4655,7 +4665,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 72,
+    "minuti": 71,
     "km": 36.2,
     "cambi": 2,
     "linee": [
@@ -4674,11 +4684,11 @@
     ]
    },
    "auto": {
-    "minuti": 36,
+    "minuti": 37,
     "km": 46.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Della Repubblica N. 4, 10040 Givoletto, Italia": {
    "lat": 45.15935229999999,
@@ -4688,11 +4698,11 @@
    "approssimativo": false,
    "mezzi": null,
    "auto": {
-    "minuti": 35,
+    "minuti": 36,
     "km": 41.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Della Repubblica, 10015 Ivrea, Italia": {
    "lat": 45.4434437,
@@ -4701,16 +4711,20 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 120,
-    "km": 78.2,
-    "cambi": 1,
+    "minuti": 126,
+    "km": 70.7,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "2",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
       "nome": "265",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "4154",
       "tipo": "BUS"
      }
     ]
@@ -4720,7 +4734,7 @@
     "km": 82.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Donatori Di Sangue 1, 10090 Bruino, Italia": {
    "lat": 45.0210231,
@@ -4748,7 +4762,7 @@
     "km": 20.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Donatori Di Sangue, 10060 Osasco, Italia": {
    "lat": 44.8491931,
@@ -4757,20 +4771,16 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 104,
-    "km": 42.2,
-    "cambi": 2,
+    "minuti": 108,
+    "km": 40.1,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "284",
+      "nome": "901",
       "tipo": "BUS"
      }
     ]
@@ -4780,7 +4790,7 @@
     "km": 39.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Europa 1, 10063 Perosa Argentina, Italia": {
    "lat": 44.95849519999999,
@@ -4789,24 +4799,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 109,
-    "km": 54.4,
-    "cambi": 3,
+    "minuti": 107,
+    "km": 55.1,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "275",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "281",
       "tipo": "BUS"
      }
     ]
@@ -4816,7 +4818,7 @@
     "km": 54.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Europa 2, 10050 Meana Di Susa, Italia": {
    "lat": 45.1208245,
@@ -4825,7 +4827,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 114,
+    "minuti": 111,
     "km": 59.1,
     "cambi": 2,
     "linee": [
@@ -4844,11 +4846,11 @@
     ]
    },
    "auto": {
-    "minuti": 52,
+    "minuti": 53,
     "km": 70.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Europa N.2, 10040 Caprie, Italia": {
    "lat": 45.118281,
@@ -4857,7 +4859,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 83,
+    "minuti": 90,
     "km": 40.3,
     "cambi": 2,
     "linee": [
@@ -4880,7 +4882,7 @@
     "km": 44.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza F. Pastore 6, 10087 Valperga, Italia": {
    "lat": 45.371597,
@@ -4889,9 +4891,9 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 126,
-    "km": 49.1,
-    "cambi": 2,
+    "minuti": 188,
+    "km": 91.3,
+    "cambi": 5,
     "linee": [
      {
       "nome": "18",
@@ -4902,17 +4904,29 @@
       "tipo": "HEAVY_RAIL"
      },
      {
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "5143",
+      "tipo": "BUS"
+     },
+     {
       "nome": "5137",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 60,
+    "minuti": 61,
     "km": 74.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Garambois 6, 10056 Oulx, Italia": {
    "lat": 45.0306292,
@@ -4921,7 +4935,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 128,
+    "minuti": 125,
     "km": 81.4,
     "cambi": 2,
     "linee": [
@@ -4940,11 +4954,11 @@
     ]
    },
    "auto": {
-    "minuti": 68,
+    "minuti": 69,
     "km": 92.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Garibaldi 7, 10080 Rivara, Italia": {
    "lat": 45.3341534,
@@ -4953,7 +4967,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 111,
+    "minuti": 110,
     "km": 45.4,
     "cambi": 1,
     "linee": [
@@ -4972,7 +4986,7 @@
     "km": 70.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Giovanni Paolo II, 10060 Campiglione Fenile, Italia": {
    "lat": 44.8019646,
@@ -4983,10 +4997,10 @@
    "mezzi": null,
    "auto": {
     "minuti": 47,
-    "km": 49.0
+    "km": 48.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza I Maggio N. 4, 10050 Coazze, Italia": {
    "lat": 45.05225249999999,
@@ -5000,7 +5014,7 @@
     "km": 53.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza I Maggio, 10082 Cuorgnè, Italia": {
    "lat": 45.4056257,
@@ -5009,9 +5023,9 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 148,
-    "km": 56.7,
-    "cambi": 2,
+    "minuti": 171,
+    "km": 88.1,
+    "cambi": 5,
     "linee": [
      {
       "nome": "18",
@@ -5022,17 +5036,29 @@
       "tipo": "HEAVY_RAIL"
      },
      {
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "5143",
+      "tipo": "BUS"
+     },
+     {
       "nome": "5137",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 62,
+    "minuti": 63,
     "km": 83.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza IV Novembre 20, 10070 Villanova Canavese, Italia": {
    "lat": 45.2428843,
@@ -5056,7 +5082,7 @@
     "km": 55.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza IV Novembre 9, 10090 Castiglione Torinese, Italia": {
    "lat": 45.1196269,
@@ -5065,10 +5091,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 82,
-    "km": 21.1,
-    "cambi": 1,
+    "minuti": 67,
+    "km": 19.9,
+    "cambi": 2,
     "linee": [
+     {
+      "nome": "2014",
+      "tipo": "BUS"
+     },
      {
       "nome": "18",
       "tipo": "BUS"
@@ -5080,11 +5110,11 @@
     ]
    },
    "auto": {
-    "minuti": 38,
+    "minuti": 39,
     "km": 19.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Italia 1, 10020 Andezeno, Italia": {
    "lat": 45.0358399,
@@ -5093,30 +5123,26 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 79,
-    "km": 26.4,
-    "cambi": 2,
+    "minuti": 74,
+    "km": 26.3,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "74",
+      "nome": "18",
       "tipo": "BUS"
      },
      {
-      "nome": "SFM",
-      "tipo": "HEAVY_RAIL"
-     },
-     {
-      "nome": "170AT",
+      "nome": "170TOA",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 28,
+    "minuti": 29,
     "km": 27.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza L.Micellone 1, 10050 San Giorio Di Susa, Italia": {
    "lat": 45.1290405,
@@ -5125,8 +5151,8 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 126,
-    "km": 54.3,
+    "minuti": 128,
+    "km": 49.1,
     "cambi": 2,
     "linee": [
      {
@@ -5138,17 +5164,17 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "1128",
+      "nome": "274",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 41,
+    "minuti": 42,
     "km": 59.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Lucca N.15, 10010 Piverone, Italia": {
    "lat": 45.4485031,
@@ -5157,10 +5183,14 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 159,
-    "km": 87.8,
+    "minuti": 183,
+    "km": 83.3,
     "cambi": 4,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -5174,21 +5204,17 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "390",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "358",
+      "nome": "380",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 64,
+    "minuti": 65,
     "km": 94.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Madonnina 1, 10040 Leini, Italia": {
    "lat": 45.1864915,
@@ -5197,12 +5223,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 79,
-    "km": 22.6,
+    "minuti": 85,
+    "km": 22.5,
     "cambi": 1,
     "linee": [
      {
-      "nome": "24",
+      "nome": "18",
       "tipo": "BUS"
      },
      {
@@ -5213,10 +5239,10 @@
    },
    "auto": {
     "minuti": 37,
-    "km": 49.9
+    "km": 50.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Martiri 1, 10050 Bruzolo, Italia": {
    "lat": 45.140852,
@@ -5225,7 +5251,7 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 97,
+    "minuti": 96,
     "km": 47.3,
     "cambi": 1,
     "linee": [
@@ -5244,7 +5270,7 @@
     "km": 58.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Martiri Della Liberta' 3, 10040 Rivalta Di Torino, Italia": {
    "lat": 45.0327729,
@@ -5268,7 +5294,7 @@
     "km": 25.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Martiri Della Liberta' 4, 10050 Salbertrand, Italia": {
    "lat": 45.0724155,
@@ -5277,7 +5303,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 113,
+    "minuti": 110,
     "km": 74.3,
     "cambi": 1,
     "linee": [
@@ -5292,11 +5318,11 @@
     ]
    },
    "auto": {
-    "minuti": 68,
+    "minuti": 69,
     "km": 93.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Martiri Liberta' 4, 10065 San Germano Chisone, Italia": {
    "lat": 44.898097,
@@ -5306,19 +5332,15 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 95,
-    "km": 44.8,
-    "cambi": 2,
+    "km": 45.9,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "275",
       "tipo": "BUS"
      }
     ]
@@ -5328,7 +5350,7 @@
     "km": 45.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Martiri Liberta' 5, 10040 Caprie, Italia": {
    "lat": 45.12027519999999,
@@ -5337,9 +5359,9 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 89,
-    "km": 42.3,
-    "cambi": 2,
+    "minuti": 98,
+    "km": 38.9,
+    "cambi": 1,
     "linee": [
      {
       "nome": "M1",
@@ -5348,19 +5370,15 @@
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
-     },
-     {
-      "nome": "1068",
-      "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 36,
+    "minuti": 37,
     "km": 47.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Martiri Liberta' 9, 10050 Vaie, Italia": {
    "lat": 45.1026264,
@@ -5369,8 +5387,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 77,
-    "km": 39.6,
+    "minuti": 76,
+    "km": 39.5,
     "cambi": 2,
     "linee": [
      {
@@ -5392,7 +5410,7 @@
     "km": 50.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Martiri Liberta' N.5, 10055 Condove, Italia": {
    "lat": 45.11640730000001,
@@ -5401,7 +5419,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 83,
+    "minuti": 82,
     "km": 37.7,
     "cambi": 1,
     "linee": [
@@ -5420,7 +5438,7 @@
     "km": 48.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Martiri Liberta', 10011 Agliè, Italia": {
    "lat": 45.3677831,
@@ -5429,16 +5447,16 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 94,
-    "km": 48.5,
+    "minuti": 144,
+    "km": 82.5,
     "cambi": 2,
     "linee": [
      {
-      "nome": "18",
+      "nome": "35",
       "tipo": "BUS"
      },
      {
-      "nome": "SFM",
+      "nome": "RV",
       "tipo": "HEAVY_RAIL"
      },
      {
@@ -5452,7 +5470,7 @@
     "km": 73.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Mazzini, 10022 Carmagnola, Italia": {
    "lat": 44.8468548,
@@ -5461,14 +5479,10 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 39,
-    "km": 26.1,
-    "cambi": 1,
+    "minuti": 42,
+    "km": 26.0,
+    "cambi": 0,
     "linee": [
-     {
-      "nome": "18",
-      "tipo": "BUS"
-     },
      {
       "nome": "RV",
       "tipo": "HEAVY_RAIL"
@@ -5480,7 +5494,7 @@
     "km": 24.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Municipio 1, 10010 Rueglio, Italia": {
    "lat": 45.3971641,
@@ -5489,132 +5503,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 148,
-    "km": 59.2,
-    "cambi": 3,
-    "linee": [
-     {
-      "nome": "18",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "SFM",
-      "tipo": "HEAVY_RAIL"
-     },
-     {
-      "nome": "3133",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "5318",
-      "tipo": "BUS"
-     }
-    ]
-   },
-   "auto": {
-    "minuti": 49,
-    "km": 75.8
-   },
-   "errore": null,
-   "aggiornato": "2026-11-25"
-  },
-  "Piazza Neruda 9 Bis, 10093 Collegno, Italia": {
-   "lat": 45.0797072,
-   "lng": 7.5678455,
-   "indirizzo_google": "Piazza Pablo Neruda, 9 bis, 10093 Collegno TO, Italia",
-   "precisione": "ROOFTOP",
-   "approssimativo": false,
-   "mezzi": {
-    "minuti": 62,
-    "km": 18.3,
-    "cambi": 1,
-    "linee": [
-     {
-      "nome": "M1",
-      "tipo": "SUBWAY"
-     },
-     {
-      "nome": "33",
-      "tipo": "BUS"
-     }
-    ]
-   },
-   "auto": {
-    "minuti": 26,
-    "km": 27.9
-   },
-   "errore": null,
-   "aggiornato": "2026-11-25"
-  },
-  "Piazza Neruda 9/Bis, 10093 Collegno, Italia": {
-   "lat": 45.0797072,
-   "lng": 7.5678455,
-   "indirizzo_google": "Piazza Pablo Neruda, 9 bis, 10093 Collegno TO, Italia",
-   "precisione": "ROOFTOP",
-   "approssimativo": false,
-   "mezzi": {
-    "minuti": 62,
-    "km": 18.3,
-    "cambi": 1,
-    "linee": [
-     {
-      "nome": "M1",
-      "tipo": "SUBWAY"
-     },
-     {
-      "nome": "33",
-      "tipo": "BUS"
-     }
-    ]
-   },
-   "auto": {
-    "minuti": 26,
-    "km": 27.9
-   },
-   "errore": null,
-   "aggiornato": "2026-11-25"
-  },
-  "Piazza Olivero, 10030 Mazzè, Italia": {
-   "lat": 45.2990766,
-   "lng": 7.937578299999999,
-   "indirizzo_google": "10035 Mazzè TO, Italia",
-   "precisione": "APPROXIMATE",
-   "approssimativo": false,
-   "mezzi": {
-    "minuti": 98,
-    "km": 66.5,
-    "cambi": 2,
-    "linee": [
-     {
-      "nome": "2",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "265",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "310",
-      "tipo": "BUS"
-     }
-    ]
-   },
-   "auto": {
-    "minuti": 50,
-    "km": 72.5
-   },
-   "errore": null,
-   "aggiornato": "2026-11-25"
-  },
-  "Piazza Ombre 1, 10010 Chiaverano, Italia": {
-   "lat": 45.4992084,
-   "lng": 7.903272899999998,
-   "indirizzo_google": "Piazza Ombre, 1, 10010 Chiaverano TO, Italia",
-   "precisione": "ROOFTOP",
-   "approssimativo": false,
-   "mezzi": {
-    "minuti": 117,
-    "km": 69.7,
+    "minuti": 561,
+    "km": 78.6,
     "cambi": 3,
     "linee": [
      {
@@ -5626,7 +5516,131 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "REG",
+      "nome": "3133",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "4152",
+      "tipo": "BUS"
+     }
+    ]
+   },
+   "auto": {
+    "minuti": 50,
+    "km": 75.8
+   },
+   "errore": null,
+   "aggiornato": "2026-12-25"
+  },
+  "Piazza Neruda 9 Bis, 10093 Collegno, Italia": {
+   "lat": 45.0797072,
+   "lng": 7.5678455,
+   "indirizzo_google": "Piazza Pablo Neruda, 9 bis, 10093 Collegno TO, Italia",
+   "precisione": "ROOFTOP",
+   "approssimativo": false,
+   "mezzi": {
+    "minuti": 61,
+    "km": 18.3,
+    "cambi": 1,
+    "linee": [
+     {
+      "nome": "M1",
+      "tipo": "SUBWAY"
+     },
+     {
+      "nome": "33",
+      "tipo": "BUS"
+     }
+    ]
+   },
+   "auto": {
+    "minuti": 26,
+    "km": 27.9
+   },
+   "errore": null,
+   "aggiornato": "2026-12-25"
+  },
+  "Piazza Neruda 9/Bis, 10093 Collegno, Italia": {
+   "lat": 45.0797072,
+   "lng": 7.5678455,
+   "indirizzo_google": "Piazza Pablo Neruda, 9 bis, 10093 Collegno TO, Italia",
+   "precisione": "ROOFTOP",
+   "approssimativo": false,
+   "mezzi": {
+    "minuti": 61,
+    "km": 18.3,
+    "cambi": 1,
+    "linee": [
+     {
+      "nome": "M1",
+      "tipo": "SUBWAY"
+     },
+     {
+      "nome": "33",
+      "tipo": "BUS"
+     }
+    ]
+   },
+   "auto": {
+    "minuti": 26,
+    "km": 27.9
+   },
+   "errore": null,
+   "aggiornato": "2026-12-25"
+  },
+  "Piazza Olivero, 10030 Mazzè, Italia": {
+   "lat": 45.2990766,
+   "lng": 7.937578299999999,
+   "indirizzo_google": "10035 Mazzè TO, Italia",
+   "precisione": "APPROXIMATE",
+   "approssimativo": false,
+   "mezzi": {
+    "minuti": 108,
+    "km": 48.3,
+    "cambi": 3,
+    "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "3316",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "4108",
+      "tipo": "BUS"
+     }
+    ]
+   },
+   "auto": {
+    "minuti": 51,
+    "km": 72.5
+   },
+   "errore": null,
+   "aggiornato": "2026-12-25"
+  },
+  "Piazza Ombre 1, 10010 Chiaverano, Italia": {
+   "lat": 45.4992084,
+   "lng": 7.903272899999998,
+   "indirizzo_google": "Piazza Ombre, 1, 10010 Chiaverano TO, Italia",
+   "precisione": "ROOFTOP",
+   "approssimativo": false,
+   "mezzi": {
+    "minuti": 160,
+    "km": 71.2,
+    "cambi": 2,
+    "linee": [
+     {
+      "nome": "35",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "RV",
       "tipo": "HEAVY_RAIL"
      },
      {
@@ -5640,7 +5654,7 @@
     "km": 89.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Pastore 2, 10087 Valperga, Italia": {
    "lat": 45.3714866,
@@ -5649,9 +5663,9 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 124,
-    "km": 49.3,
-    "cambi": 2,
+    "minuti": 184,
+    "km": 90.7,
+    "cambi": 5,
     "linee": [
      {
       "nome": "18",
@@ -5662,17 +5676,29 @@
       "tipo": "HEAVY_RAIL"
      },
      {
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "5143",
+      "tipo": "BUS"
+     },
+     {
       "nome": "5137",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 61,
+    "minuti": 62,
     "km": 75.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Pellico 6, 10023 Chieri, Italia": {
    "lat": 45.0100458,
@@ -5681,7 +5707,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 45,
+    "minuti": 40,
     "km": 19.2,
     "cambi": 1,
     "linee": [
@@ -5697,10 +5723,10 @@
    },
    "auto": {
     "minuti": 23,
-    "km": 21.8
+    "km": 23.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Polonia 94, Torino, Italia": {
    "lat": 45.0350392,
@@ -5724,7 +5750,7 @@
     "km": 1.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Repubblica 6, 10083 Favria, Italia": {
    "lat": 45.332292,
@@ -5733,30 +5759,42 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 115,
-    "km": 43.0,
-    "cambi": 2,
+    "minuti": 198,
+    "km": 96.9,
+    "cambi": 5,
     "linee": [
      {
       "nome": "18",
       "tipo": "BUS"
      },
      {
-      "nome": "3092",
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "5143",
       "tipo": "BUS"
      },
      {
-      "nome": "3502",
+      "nome": "5137",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 54,
+    "minuti": 55,
     "km": 69.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Repubblica, 10015 Ivrea, Italia": {
    "lat": 45.4434437,
@@ -5765,16 +5803,20 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 120,
-    "km": 78.2,
-    "cambi": 1,
+    "minuti": 126,
+    "km": 70.7,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "2",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
       "nome": "265",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "4154",
       "tipo": "BUS"
      }
     ]
@@ -5784,7 +5826,7 @@
     "km": 82.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Roma 1, 10040 Rubiana, Italia": {
    "lat": 45.1393658,
@@ -5793,13 +5835,13 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 528,
-    "km": 51.4,
+    "minuti": 536,
+    "km": 51.9,
     "cambi": 3,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "SFM",
@@ -5816,11 +5858,11 @@
     ]
    },
    "auto": {
-    "minuti": 40,
+    "minuti": 41,
     "km": 46.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Roma 2, 10060 Angrogna, Italia": {
    "lat": 44.8431746,
@@ -5834,7 +5876,7 @@
     "km": 53.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza Roma, 10060 Angrogna, Italia": {
    "lat": 44.8426457,
@@ -5844,11 +5886,11 @@
    "approssimativo": false,
    "mezzi": null,
    "auto": {
-    "minuti": 53,
+    "minuti": 54,
     "km": 53.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Piazza S.Martino 2, 10061 Cavour, Italia": {
    "lat": 44.7868575,
