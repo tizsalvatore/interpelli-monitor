@@ -26119,12 +26119,12 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 52,
-    "km": 10.4,
+    "minuti": 49,
+    "km": 12.0,
     "cambi": 1,
     "linee": [
      {
-      "nome": "2",
+      "nome": "34",
       "tipo": "BUS"
      },
      {
@@ -26134,11 +26134,11 @@
     ]
    },
    "auto": {
-    "minuti": 18,
+    "minuti": 19,
     "km": 9.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Sergio De Vitis 15, 10094 Giaveno, Italia": {
    "lat": 45.042062,
@@ -26152,7 +26152,7 @@
     "km": 51.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Sestriere 60, 10098 Rivoli, Italia": {
    "lat": 45.07413469999999,
@@ -26176,11 +26176,11 @@
     ]
    },
    "auto": {
-    "minuti": 19,
+    "minuti": 20,
     "km": 26.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Sestriere 70, 10048 Vinovo, Italia": {
    "lat": 44.9754855,
