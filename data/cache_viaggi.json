@@ -16079,10 +16079,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 86,
-    "km": 21.7,
-    "cambi": 1,
+    "minuti": 71,
+    "km": 20.5,
+    "cambi": 2,
     "linee": [
+     {
+      "nome": "2014",
+      "tipo": "BUS"
+     },
      {
       "nome": "18",
       "tipo": "BUS"
@@ -16094,11 +16098,11 @@
     ]
    },
    "auto": {
-    "minuti": 39,
+    "minuti": 40,
     "km": 19.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Finalmarina 5, 10126 Torino, Italia": {
    "lat": 45.0327218,
@@ -16122,7 +16126,7 @@
     "km": 2.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Fiochetto 29, 10152 Torino, Italia": {
    "lat": 45.07587540000001,
@@ -16132,7 +16136,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 37,
-    "km": 7.3,
+    "km": 7.0,
     "cambi": 0,
     "linee": [
      {
@@ -16146,7 +16150,7 @@
     "km": 7.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Fiume 18, 10036 Settimo Torinese, Italia": {
    "lat": 45.1406182,
@@ -16174,7 +16178,7 @@
     "km": 47.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Fiume 19, 10036 Settimo Torinese, Italia": {
    "lat": 45.1406759,
@@ -16183,7 +16187,7 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 41,
+    "minuti": 42,
     "km": 19.5,
     "cambi": 1,
     "linee": [
@@ -16202,7 +16206,7 @@
     "km": 47.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Flecchia 10, 10135 Torino, Italia": {
    "lat": 45.02321,
@@ -16226,7 +16230,7 @@
     "km": 1.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Folis 8, 10025 Pino Torinese, Italia": {
    "lat": 45.0431716,
@@ -16235,12 +16239,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 68,
-    "km": 16.0,
-    "cambi": 1,
+    "minuti": 72,
+    "km": 15.2,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "24",
+      "nome": "18",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "61",
       "tipo": "BUS"
      },
      {
@@ -16250,11 +16258,11 @@
     ]
    },
    "auto": {
-    "minuti": 29,
-    "km": 14.3
+    "minuti": 28,
+    "km": 15.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Fonte Blancio, 10062 Luserna San Giovanni, Italia": {
    "lat": 44.8082316,
@@ -16263,30 +16271,26 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 113,
-    "km": 51.6,
-    "cambi": 2,
+    "minuti": 118,
+    "km": 49.4,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "284",
+      "nome": "901",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 48,
+    "minuti": 49,
     "km": 50.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Forneris 25, 10080 Pertusio, Italia": {
    "lat": 45.3532204,
@@ -16294,31 +16298,13 @@
    "indirizzo_google": "Via Forneris, 25, 10082 Pertusio TO, Italia",
    "precisione": "ROOFTOP",
    "approssimativo": false,
-   "mezzi": {
-    "minuti": 134,
-    "km": 47.2,
-    "cambi": 2,
-    "linee": [
-     {
-      "nome": "18",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "3092",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "5134",
-      "tipo": "BUS"
-     }
-    ]
-   },
+   "mezzi": null,
    "auto": {
-    "minuti": 59,
+    "minuti": 60,
     "km": 72.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Fossano 16, 10144 Torino, Italia": {
    "lat": 45.0856346,
@@ -16327,8 +16313,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 44,
-    "km": 9.1,
+    "minuti": 48,
+    "km": 9.2,
     "cambi": 1,
     "linee": [
      {
@@ -16336,17 +16322,17 @@
       "tipo": "SUBWAY"
      },
      {
-      "nome": "29",
-      "tipo": "BUS"
+      "nome": "13",
+      "tipo": "TRAM"
      }
     ]
    },
    "auto": {
-    "minuti": 25,
+    "minuti": 26,
     "km": 10.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Fossano 7, 10040 Rivalta Di Torino, Italia": {
    "lat": 44.9974814,
@@ -16355,7 +16341,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 44,
+    "minuti": 40,
     "km": 16.0,
     "cambi": 1,
     "linee": [
@@ -16374,7 +16360,7 @@
     "km": 16.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Fossano 8, 10144 Torino, Italia": {
    "lat": 45.0854065,
@@ -16383,8 +16369,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 45,
-    "km": 9.1,
+    "minuti": 48,
+    "km": 9.5,
     "cambi": 1,
     "linee": [
      {
@@ -16392,17 +16378,17 @@
       "tipo": "SUBWAY"
      },
      {
-      "nome": "29",
+      "nome": "72/",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 25,
+    "minuti": 26,
     "km": 10.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Frandina 6, 10015 Ivrea, Italia": {
    "lat": 45.45002299999999,
@@ -16411,7 +16397,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 126,
+    "minuti": 128,
     "km": 68.9,
     "cambi": 2,
     "linee": [
@@ -16430,11 +16416,11 @@
     ]
    },
    "auto": {
-    "minuti": 60,
+    "minuti": 61,
     "km": 89.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Fratelli Cervi 1, 10023 Chieri, Italia": {
    "lat": 44.99677459999999,
@@ -16443,12 +16429,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 50,
-    "km": 20.8,
+    "minuti": 69,
+    "km": 22.4,
     "cambi": 2,
     "linee": [
      {
-      "nome": "18",
+      "nome": "74",
       "tipo": "BUS"
      },
      {
@@ -16466,7 +16452,7 @@
     "km": 20.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Frejus 67, 10043 Orbassano, Italia": {
    "lat": 45.007902,
@@ -16475,12 +16461,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 56,
-    "km": 13.1,
+    "minuti": 66,
+    "km": 15.7,
     "cambi": 1,
     "linee": [
      {
-      "nome": "43",
+      "nome": "74",
       "tipo": "BUS"
      },
      {
@@ -16494,7 +16480,7 @@
     "km": 14.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Frejus 69, 10043 Orbassano, Italia": {
    "lat": 45.0082683,
@@ -16503,12 +16489,12 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 54,
-    "km": 13.3,
+    "minuti": 64,
+    "km": 15.8,
     "cambi": 1,
     "linee": [
      {
-      "nome": "43",
+      "nome": "74",
       "tipo": "BUS"
      },
      {
@@ -16522,7 +16508,7 @@
     "km": 14.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. B. Rossano 9, 10090 Rivoli, Italia": {
    "lat": 45.0522213,
@@ -16550,11 +16536,11 @@
     ]
    },
    "auto": {
-    "minuti": 20,
+    "minuti": 21,
     "km": 26.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. B. Rossano 9, 10098 Rivoli, Italia": {
    "lat": 45.0522213,
@@ -16582,11 +16568,11 @@
     ]
    },
    "auto": {
-    "minuti": 20,
+    "minuti": 21,
     "km": 26.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Bobba 33, 10050 Borgone Susa, Italia": {
    "lat": 45.1196303,
@@ -16595,7 +16581,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 82,
+    "minuti": 81,
     "km": 43.8,
     "cambi": 1,
     "linee": [
@@ -16610,11 +16596,11 @@
     ]
    },
    "auto": {
-    "minuti": 42,
+    "minuti": 43,
     "km": 56.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Dalla Chiesa 24, 10079 Mappano, Italia": {
    "lat": 45.1344767,
@@ -16623,7 +16609,7 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 47,
+    "minuti": 48,
     "km": 20.0,
     "cambi": 1,
     "linee": [
@@ -16638,11 +16624,11 @@
     ]
    },
    "auto": {
-    "minuti": 39,
-    "km": 20.1
+    "minuti": 37,
+    "km": 50.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Leopardi 16, 10093 Collegno, Italia": {
    "lat": 45.0757844,
@@ -16666,7 +16652,7 @@
     "km": 10.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Leopardi 20, 10093 Collegno, Italia": {
    "lat": 45.0760855,
@@ -16690,7 +16676,7 @@
     "km": 10.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Lisa 18, 10020 Arignano, Italia": {
    "lat": 45.0438366,
@@ -16699,20 +16685,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 91,
-    "km": 32.4,
-    "cambi": 2,
+    "minuti": 92,
+    "km": 30.0,
+    "cambi": 1,
     "linee": [
      {
       "nome": "18",
       "tipo": "BUS"
      },
      {
-      "nome": "15",
-      "tipo": "TRAM"
-     },
-     {
-      "nome": "170AT",
+      "nome": "170TOA",
       "tipo": "BUS"
      }
     ]
@@ -16722,7 +16704,7 @@
     "km": 30.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Marconi 23Bis, 10085 Pont-Canavese, Italia": {
    "lat": 45.42118989999999,
@@ -16731,10 +16713,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 189,
-    "km": 92.4,
-    "cambi": 4,
+    "minuti": 191,
+    "km": 92.6,
+    "cambi": 5,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -16758,11 +16744,11 @@
     ]
    },
    "auto": {
-    "minuti": 68,
+    "minuti": 69,
     "km": 88.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Marconi, 10080 Val Di Chy, Italia": {
    "lat": 45.4606698,
@@ -16771,8 +16757,8 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 146,
-    "km": 83.8,
+    "minuti": 147,
+    "km": 83.9,
     "cambi": 2,
     "linee": [
      {
@@ -16790,11 +16776,11 @@
     ]
    },
    "auto": {
-    "minuti": 67,
+    "minuti": 68,
     "km": 91.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Matteotti 3, 10020 Riva Presso Chieri, Italia": {
    "lat": 44.9802318,
@@ -16822,7 +16808,7 @@
     "km": 32.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Matteotti, 10016 Montalto Dora, Italia": {
    "lat": 45.48879,
@@ -16831,8 +16817,8 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 127,
-    "km": 68.6,
+    "minuti": 140,
+    "km": 73.5,
     "cambi": 2,
     "linee": [
      {
@@ -16840,8 +16826,8 @@
       "tipo": "SUBWAY"
      },
      {
-      "nome": "265",
-      "tipo": "BUS"
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "265",
@@ -16850,11 +16836,11 @@
     ]
    },
    "auto": {
-    "minuti": 62,
+    "minuti": 63,
     "km": 87.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Ratti 1, 10090 Trana, Italia": {
    "lat": 45.0363721,
@@ -16882,7 +16868,7 @@
     "km": 40.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G. Rossini, 10015 Ivrea, Italia": {
    "lat": 45.4493897,
@@ -16891,16 +16877,20 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 113,
-    "km": 78.7,
-    "cambi": 1,
+    "minuti": 126,
+    "km": 69.9,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "2",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
       "nome": "265",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "4154",
       "tipo": "BUS"
      }
     ]
@@ -16910,7 +16900,7 @@
     "km": 82.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via G.Marconi 23Bis, 10085 Pont-Canavese, Italia": {
    "lat": 45.42118989999999,
@@ -16919,10 +16909,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 189,
-    "km": 92.4,
-    "cambi": 4,
+    "minuti": 191,
+    "km": 92.6,
+    "cambi": 5,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -16946,11 +16940,11 @@
     ]
    },
    "auto": {
-    "minuti": 68,
+    "minuti": 69,
     "km": 88.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Galimberti 5, 10024 Moncalieri, Italia": {
    "lat": 45.0075888,
@@ -16974,7 +16968,7 @@
     "km": 2.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Galimberti 7, 10024 Moncalieri, Italia": {
    "lat": 45.0076916,
@@ -16998,7 +16992,7 @@
     "km": 2.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gallo 5, 10080 Colleretto Castelnuovo, Italia": {
    "lat": 45.4237498,
@@ -17007,17 +17001,13 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 616,
-    "km": 70.6,
-    "cambi": 3,
+    "minuti": 646,
+    "km": 64.9,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "24",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "5135",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "5137",
@@ -17030,11 +17020,11 @@
     ]
    },
    "auto": {
-    "minuti": 65,
+    "minuti": 66,
     "km": 84.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Galvani 3, 10060 San Pietro Val Lemina, Italia": {
    "lat": 44.9072045,
@@ -17043,8 +17033,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 89,
-    "km": 38.8,
+    "minuti": 450,
+    "km": 42.6,
     "cambi": 2,
     "linee": [
      {
@@ -17052,8 +17042,8 @@
       "tipo": "BUS"
      },
      {
-      "nome": "SFM",
-      "tipo": "HEAVY_RAIL"
+      "nome": "282",
+      "tipo": "BUS"
      },
      {
       "nome": "701",
@@ -17066,7 +17056,7 @@
     "km": 43.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Galvani 3, 10064 San Pietro Val Lemina, Italia": {
    "lat": 44.9072045,
@@ -17075,8 +17065,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 89,
-    "km": 38.8,
+    "minuti": 450,
+    "km": 42.6,
     "cambi": 2,
     "linee": [
      {
@@ -17084,8 +17074,8 @@
       "tipo": "BUS"
      },
      {
-      "nome": "SFM",
-      "tipo": "HEAVY_RAIL"
+      "nome": "282",
+      "tipo": "BUS"
      },
      {
       "nome": "701",
@@ -17098,7 +17088,7 @@
     "km": 43.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Garessio 24/5, 10126 Torino, Italia": {
    "lat": 45.0307413,
@@ -17118,11 +17108,11 @@
     ]
    },
    "auto": {
-    "minuti": 3,
+    "minuti": 4,
     "km": 1.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Garibaldi 1, 10040 Volvera, Italia": {
    "lat": 44.9524365,
@@ -17132,7 +17122,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 48,
-    "km": 21.0,
+    "km": 23.3,
     "cambi": 1,
     "linee": [
      {
@@ -17150,7 +17140,7 @@
     "km": 20.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Garibaldi 1, 10057 Sant'Ambrogio Di Torino, Italia": {
    "lat": 45.0976863,
@@ -17159,7 +17149,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 68,
+    "minuti": 67,
     "km": 33.4,
     "cambi": 1,
     "linee": [
@@ -17174,11 +17164,11 @@
     ]
    },
    "auto": {
-    "minuti": 32,
+    "minuti": 33,
     "km": 43.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Garibaldi 12, 10022 Carmagnola, Italia": {
    "lat": 44.8482858,
@@ -17187,22 +17177,22 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 60,
-    "km": 24.2,
+    "minuti": 46,
+    "km": 26.3,
     "cambi": 0,
     "linee": [
      {
-      "nome": "259",
-      "tipo": "BUS"
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
    "auto": {
     "minuti": 21,
-    "km": 24.1
+    "km": 24.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Garibaldi 28/1, 10080 Vistrorio, Italia": {
    "lat": 45.4423389,
@@ -17211,10 +17201,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 201,
-    "km": 77.1,
-    "cambi": 3,
+    "minuti": 203,
+    "km": 77.3,
+    "cambi": 4,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -17238,7 +17232,7 @@
     "km": 88.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Garibaldi 3/B, 10048 Vinovo, Italia": {
    "lat": 44.9511639,
@@ -17262,7 +17256,7 @@
     "km": 14.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Garibaldi 4, 10071 Borgaro Torinese, Italia": {
    "lat": 45.1479045,
@@ -17290,7 +17284,7 @@
     "km": 40.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Garibaldi 7, 10057 Sant'Ambrogio Di Torino, Italia": {
    "lat": 45.0985879,
@@ -17299,7 +17293,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 66,
+    "minuti": 65,
     "km": 33.3,
     "cambi": 1,
     "linee": [
@@ -17318,7 +17312,7 @@
     "km": 43.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Garibaldi, 10045 Piossasco, Italia": {
    "lat": 44.9889411,
@@ -17327,16 +17321,20 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 65,
-    "km": 23.3,
-    "cambi": 1,
+    "minuti": 53,
+    "km": 21.3,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "74",
+      "nome": "2",
       "tipo": "BUS"
      },
      {
       "nome": "1085",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "1510",
       "tipo": "BUS"
      }
     ]
@@ -17346,7 +17344,7 @@
     "km": 23.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gassino 13, 10132 Torino, Italia": {
    "lat": 45.0667671,
@@ -17355,26 +17353,26 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 50,
-    "km": 8.9,
+    "minuti": 51,
+    "km": 9.1,
     "cambi": 1,
     "linee": [
      {
-      "nome": "18",
+      "nome": "267",
       "tipo": "BUS"
      },
      {
-      "nome": "61",
+      "nome": "66",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 18,
+    "minuti": 19,
     "km": 8.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gatti 18, 10098 Rivoli, Italia": {
    "lat": 45.06669400000001,
@@ -17383,20 +17381,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 70,
-    "km": 23.0,
-    "cambi": 2,
+    "minuti": 81,
+    "km": 19.3,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "18",
+      "tipo": "BUS"
      },
      {
-      "nome": "SFM",
-      "tipo": "HEAVY_RAIL"
-     },
-     {
-      "nome": "1432",
+      "nome": "17",
       "tipo": "BUS"
      }
     ]
@@ -17406,7 +17400,7 @@
     "km": 28.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gauthier 23 (B.Ta Revigliasco), 10024 Moncalieri, Italia": {
    "lat": 45.0183183,
@@ -17415,12 +17409,12 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 41,
-    "km": 11.7,
+    "minuti": 42,
+    "km": 11.6,
     "cambi": 1,
     "linee": [
      {
-      "nome": "45",
+      "nome": "45/",
       "tipo": "BUS"
      },
      {
@@ -17430,11 +17424,11 @@
     ]
    },
    "auto": {
-    "minuti": 18,
+    "minuti": 19,
     "km": 11.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gen. C. Alberto Dalla Chiesa N. 3, 10085 Pont-Canavese, Italia": {
    "lat": 45.42140149999999,
@@ -17443,10 +17437,14 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 188,
-    "km": 92.3,
-    "cambi": 4,
+    "minuti": 190,
+    "km": 92.5,
+    "cambi": 5,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -17470,11 +17468,11 @@
     ]
    },
    "auto": {
-    "minuti": 67,
+    "minuti": 68,
     "km": 87.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gen. Perotti 85, 10095 Grugliasco, Italia": {
    "lat": 45.0598041,
@@ -17483,26 +17481,26 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 55,
-    "km": 11.0,
+    "minuti": 54,
+    "km": 12.9,
     "cambi": 1,
     "linee": [
      {
-      "nome": "43",
+      "nome": "2014",
       "tipo": "BUS"
      },
      {
-      "nome": "38",
+      "nome": "17",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
     "minuti": 20,
-    "km": 10.3
+    "km": 9.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via General Cabrera 10, 10077 San Maurizio Canavese, Italia": {
    "lat": 45.2113242,
@@ -17511,10 +17509,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 80,
-    "km": 28.3,
-    "cambi": 0,
+    "minuti": 77,
+    "km": 28.4,
+    "cambi": 1,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -17522,11 +17524,11 @@
     ]
    },
    "auto": {
-    "minuti": 37,
+    "minuti": 38,
     "km": 52.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via General Cabrera 12, 10077 San Maurizio Canavese, Italia": {
    "lat": 45.2113664,
@@ -17535,10 +17537,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 79,
-    "km": 28.2,
-    "cambi": 0,
+    "minuti": 77,
+    "km": 28.4,
+    "cambi": 1,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -17546,11 +17552,11 @@
     ]
    },
    "auto": {
-    "minuti": 37,
+    "minuti": 38,
     "km": 52.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Generale Colombini 31, 10060 San Secondo Di Pinerolo, Italia": {
    "lat": 44.8665439,
@@ -17559,24 +17565,20 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 111,
-    "km": 48.5,
-    "cambi": 3,
+    "minuti": 100,
+    "km": 40.9,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "18",
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "901",
       "tipo": "BUS"
      },
      {
-      "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "284",
+      "nome": "275",
       "tipo": "BUS"
      }
     ]
@@ -17586,7 +17588,7 @@
     "km": 41.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Genolino 77, 10094 Giaveno, Italia": {
    "lat": 45.03959469999999,
@@ -17596,7 +17598,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 87,
-    "km": 34.6,
+    "km": 31.5,
     "cambi": 1,
     "linee": [
      {
@@ -17614,7 +17616,7 @@
     "km": 49.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Genova 7, 10076 Nole, Italia": {
    "lat": 45.2423645,
@@ -17623,16 +17625,20 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 91,
-    "km": 34.3,
-    "cambi": 1,
+    "minuti": 82,
+    "km": 33.8,
+    "cambi": 2,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "3971",
+      "nome": "BUS",
       "tipo": "BUS"
      }
     ]
@@ -17642,7 +17648,7 @@
     "km": 59.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gerbole 6, 10040 Volvera, Italia": {
    "lat": 44.9791705,
@@ -17652,7 +17658,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 59,
-    "km": 25.1,
+    "km": 27.4,
     "cambi": 1,
     "linee": [
      {
@@ -17666,11 +17672,11 @@
     ]
    },
    "auto": {
-    "minuti": 20,
+    "minuti": 21,
     "km": 16.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Germonio 4, 10142 Torino, Italia": {
    "lat": 45.0737205,
@@ -17694,7 +17700,7 @@
     "km": 9.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gerolamo Tiraboschi 33, 10149 Torino, Italia": {
    "lat": 45.0974732,
@@ -17703,7 +17709,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 58,
+    "minuti": 56,
     "km": 11.3,
     "cambi": 0,
     "linee": [
@@ -17714,11 +17720,11 @@
     ]
    },
    "auto": {
-    "minuti": 26,
+    "minuti": 27,
     "km": 10.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Ghautier 23 (B.Ta Revigliasco), 10024 Moncalieri, Italia": {
    "lat": 45.0183183,
@@ -17727,12 +17733,12 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 41,
-    "km": 11.7,
+    "minuti": 42,
+    "km": 11.6,
     "cambi": 1,
     "linee": [
      {
-      "nome": "45",
+      "nome": "45/",
       "tipo": "BUS"
      },
      {
@@ -17742,11 +17748,11 @@
     ]
    },
    "auto": {
-    "minuti": 18,
+    "minuti": 19,
     "km": 11.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Ghetto 30, 10059 Novalesa, Italia": {
    "lat": 45.192697,
@@ -17755,7 +17761,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 126,
+    "minuti": 125,
     "km": 66.5,
     "cambi": 2,
     "linee": [
@@ -17778,7 +17784,7 @@
     "km": 76.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gino 20, 10090 Sangano, Italia": {
    "lat": 45.0287045,
@@ -17806,7 +17812,7 @@
     "km": 35.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giolitti 8, 10078 Venaria Reale, Italia": {
    "lat": 45.1275101,
@@ -17827,10 +17833,10 @@
    },
    "auto": {
     "minuti": 28,
-    "km": 37.0
+    "km": 36.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giotto 40, 10090 Trana, Italia": {
    "lat": 45.0348816,
@@ -17854,11 +17860,11 @@
     ]
    },
    "auto": {
-    "minuti": 38,
+    "minuti": 39,
     "km": 40.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giovanni Falcone N. 2, 10040 San Gillio, Italia": {
    "lat": 45.1375582,
@@ -17867,7 +17873,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 95,
+    "minuti": 105,
     "km": 24.5,
     "cambi": 2,
     "linee": [
@@ -17886,11 +17892,11 @@
     ]
    },
    "auto": {
-    "minuti": 29,
+    "minuti": 30,
     "km": 36.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giovanni XXIII 19, 10064 Pinerolo, Italia": {
    "lat": 44.8933694,
@@ -17899,10 +17905,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 68,
-    "km": 34.1,
-    "cambi": 0,
+    "minuti": 64,
+    "km": 34.3,
+    "cambi": 1,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -17914,7 +17924,7 @@
     "km": 37.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giovanni XXIII 19, Pinerolo, Italia": {
    "lat": 44.8933694,
@@ -17923,10 +17933,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 68,
-    "km": 34.1,
-    "cambi": 0,
+    "minuti": 64,
+    "km": 34.3,
+    "cambi": 1,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -17938,7 +17952,7 @@
     "km": 37.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giovanni XXIII, 10064 Pinerolo, Italia": {
    "lat": 44.8930247,
@@ -17947,10 +17961,14 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 63,
-    "km": 33.8,
-    "cambi": 0,
+    "minuti": 60,
+    "km": 34.0,
+    "cambi": 1,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -17962,7 +17980,7 @@
     "km": 37.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giraudo 15, 10081 Castellamonte, Italia": {
    "lat": 45.3830878,
@@ -17971,24 +17989,20 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 130,
-    "km": 74.0,
-    "cambi": 3,
+    "minuti": 194,
+    "km": 81.9,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "18",
+      "nome": "35",
       "tipo": "BUS"
      },
      {
-      "nome": "SFM",
+      "nome": "RV",
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "3316",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "4108",
+      "nome": "5143",
       "tipo": "BUS"
      }
     ]
@@ -17998,7 +18012,7 @@
     "km": 76.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giugliano 1, 10098 Rivoli, Italia": {
    "lat": 45.07046080000001,
@@ -18007,16 +18021,16 @@
    "precisione": "APPROXIMATE",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 75,
-    "km": 19.1,
+    "minuti": 80,
+    "km": 19.0,
     "cambi": 1,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "18",
+      "tipo": "BUS"
      },
      {
-      "nome": "36",
+      "nome": "17",
       "tipo": "BUS"
      }
     ]
@@ -18026,7 +18040,7 @@
     "km": 27.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giulia Di Barolo 8, 10124 Torino, Italia": {
    "lat": 45.0667284,
@@ -18035,8 +18049,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 36,
-    "km": 6.7,
+    "minuti": 35,
+    "km": 6.4,
     "cambi": 0,
     "linee": [
      {
@@ -18046,11 +18060,11 @@
     ]
    },
    "auto": {
-    "minuti": 16,
-    "km": 6.7
+    "minuti": 18,
+    "km": 7.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Giuseppe Piazzi 57, 10129 Torino, Italia": {
    "lat": 45.0517079,
@@ -18059,22 +18073,26 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 29,
-    "km": 4.9,
-    "cambi": 0,
+    "minuti": 27,
+    "km": 5.1,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "259",
+      "nome": "2014",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "66",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 13,
-    "km": 5.6
+    "minuti": 14,
+    "km": 4.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Givoletto 2, 10040 Val Della Torre, Italia": {
    "lat": 45.1349576,
@@ -18088,7 +18106,7 @@
     "km": 40.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gnavi 1, 10014 Caluso, Italia": {
    "lat": 45.3065285,
@@ -18097,13 +18115,13 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 83,
-    "km": 48.3,
-    "cambi": 3,
+    "minuti": 106,
+    "km": 48.6,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "18",
+      "tipo": "BUS"
      },
      {
       "nome": "RV",
@@ -18112,19 +18130,15 @@
      {
       "nome": "REG",
       "tipo": "HEAVY_RAIL"
-     },
-     {
-      "nome": "3321",
-      "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 47,
+    "minuti": 48,
     "km": 70.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gorresio 13, 10151 Torino, Italia": {
    "lat": 45.0998603,
@@ -18133,7 +18147,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 61,
+    "minuti": 59,
     "km": 11.9,
     "cambi": 0,
     "linee": [
@@ -18144,11 +18158,11 @@
     ]
    },
    "auto": {
-    "minuti": 27,
+    "minuti": 28,
     "km": 11.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Goytre 4, 10061 Cavour, Italia": {
    "lat": 44.7860766,
@@ -18156,35 +18170,13 @@
    "indirizzo_google": "Via Goitre, 4, 10061 Cavour TO, Italia",
    "precisione": "ROOFTOP",
    "approssimativo": false,
-   "mezzi": {
-    "minuti": 494,
-    "km": 66.4,
-    "cambi": 3,
-    "linee": [
-     {
-      "nome": "18",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "282",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "299T",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "112",
-      "tipo": "BUS"
-     }
-    ]
-   },
+   "mezzi": null,
    "auto": {
     "minuti": 45,
     "km": 47.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gramsci 12, 10043 Orbassano, Italia": {
    "lat": 45.0051267,
@@ -18193,12 +18185,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 58,
-    "km": 14.1,
+    "minuti": 68,
+    "km": 16.6,
     "cambi": 1,
     "linee": [
      {
-      "nome": "43",
+      "nome": "74",
       "tipo": "BUS"
      },
      {
@@ -18212,7 +18204,7 @@
     "km": 14.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Grange 24, 10044 Pianezza, Italia": {
    "lat": 45.1234895,
@@ -18236,11 +18228,11 @@
     ]
    },
    "auto": {
-    "minuti": 27,
+    "minuti": 28,
     "km": 35.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Grazia Deledda 10, 10028 Trofarello, Italia": {
    "lat": 44.9819439,
@@ -18249,22 +18241,22 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 35,
+    "minuti": 34,
     "km": 9.6,
     "cambi": 0,
     "linee": [
      {
-      "nome": "45",
+      "nome": "45/",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 14,
+    "minuti": 15,
     "km": 10.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gromis 3, 10080 Lusigliè, Italia": {
    "lat": 45.31777049999999,
@@ -18273,8 +18265,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 83,
-    "km": 40.9,
+    "minuti": 124,
+    "km": 44.4,
     "cambi": 2,
     "linee": [
      {
@@ -18286,17 +18278,17 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "5145",
+      "nome": "5135",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 49,
+    "minuti": 50,
     "km": 65.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Gromis 8, 10080 Lusigliè, Italia": {
    "lat": 45.317357,
@@ -18305,8 +18297,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 84,
-    "km": 41.0,
+    "minuti": 125,
+    "km": 44.4,
     "cambi": 2,
     "linee": [
      {
@@ -18318,17 +18310,17 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "5145",
+      "nome": "5135",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 49,
+    "minuti": 50,
     "km": 65.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Guarini 19, 10078 Venaria Reale, Italia": {
    "lat": 45.1224987,
@@ -18338,7 +18330,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 58,
-    "km": 18.2,
+    "km": 18.7,
     "cambi": 1,
     "linee": [
      {
@@ -18356,7 +18348,7 @@
     "km": 36.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Guido Gozzano 6, 10026 Santena, Italia": {
    "lat": 44.9448044,
@@ -18365,12 +18357,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 56,
-    "km": 17.4,
-    "cambi": 0,
+    "minuti": 53,
+    "km": 15.4,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "45",
+      "nome": "45/",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "2073",
       "tipo": "BUS"
      }
     ]
@@ -18380,7 +18376,7 @@
     "km": 18.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Guido Rossa 12, 10013 Borgofranco D'Ivrea, Italia": {
    "lat": 45.51459999999999,
@@ -18389,7 +18385,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 143,
+    "minuti": 144,
     "km": 76.1,
     "cambi": 2,
     "linee": [
@@ -18412,7 +18408,7 @@
     "km": 93.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via IV Novembre 14, 10073 Ciriè, Italia": {
    "lat": 45.2276842,
@@ -18421,10 +18417,14 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 76,
-    "km": 30.2,
-    "cambi": 0,
+    "minuti": 74,
+    "km": 30.3,
+    "cambi": 1,
     "linee": [
+     {
+      "nome": "18",
+      "tipo": "BUS"
+     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -18432,11 +18432,11 @@
     ]
    },
    "auto": {
-    "minuti": 41,
+    "minuti": 42,
     "km": 55.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via IV Novembre 2, 10069 Villar Perosa, Italia": {
    "lat": 44.9207458,
@@ -18445,20 +18445,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 92,
-    "km": 47.1,
-    "cambi": 2,
+    "minuti": 94,
+    "km": 48.2,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "275",
       "tipo": "BUS"
      }
     ]
@@ -18468,7 +18464,7 @@
     "km": 49.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via IV Novembre 33, 10060 Buriasco, Italia": {
    "lat": 44.87541179999999,
@@ -18496,11 +18492,11 @@
     ]
    },
    "auto": {
-    "minuti": 33,
+    "minuti": 34,
     "km": 33.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via IV Novembre, 10034 Chivasso, Italia": {
    "lat": 45.1948301,
@@ -18509,7 +18505,7 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 48,
+    "minuti": 44,
     "km": 31.1,
     "cambi": 1,
     "linee": [
@@ -18524,11 +18520,11 @@
     ]
    },
    "auto": {
-    "minuti": 41,
+    "minuti": 42,
     "km": 59.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Ischia 6, 10098 Rivoli, Italia": {
    "lat": 45.06281,
@@ -18537,12 +18533,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 86,
+    "minuti": 83,
     "km": 19.9,
     "cambi": 1,
     "linee": [
      {
-      "nome": "24",
+      "nome": "18",
       "tipo": "BUS"
      },
      {
@@ -18556,7 +18552,7 @@
     "km": 28.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Ivrea 1, 10010 Samone, Italia": {
    "lat": 45.4511652,
@@ -18565,7 +18561,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 111,
+    "minuti": 113,
     "km": 62.3,
     "cambi": 1,
     "linee": [
@@ -18584,7 +18580,7 @@
     "km": 82.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Ivrea 101, 10016 Montalto Dora, Italia": {
    "lat": 45.4824429,
@@ -18593,7 +18589,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 123,
+    "minuti": 125,
     "km": 67.0,
     "cambi": 2,
     "linee": [
@@ -18612,11 +18608,11 @@
     ]
    },
    "auto": {
-    "minuti": 60,
+    "minuti": 61,
     "km": 86.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Ivrea 6, 10010 Loranzè, Italia": {
    "lat": 45.4405375,
@@ -18625,24 +18621,20 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 127,
-    "km": 60.3,
-    "cambi": 3,
+    "minuti": 123,
+    "km": 70.4,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "18",
+      "nome": "35",
       "tipo": "BUS"
      },
      {
-      "nome": "SFM",
+      "nome": "RV",
       "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "5145",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "5143",
       "tipo": "BUS"
      }
     ]
@@ -18652,7 +18644,7 @@
     "km": 82.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Ivrea 67, 10010 Candia Canavese, Italia": {
    "lat": 45.33218340000001,
@@ -18661,7 +18653,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 87,
+    "minuti": 89,
     "km": 50.6,
     "cambi": 2,
     "linee": [
@@ -18680,11 +18672,11 @@
     ]
    },
    "auto": {
-    "minuti": 50,
+    "minuti": 51,
     "km": 73.5
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Ivrea 69, 10010 Candia Canavese, Italia": {
    "lat": 45.33127160000001,
@@ -18693,7 +18685,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 85,
+    "minuti": 87,
     "km": 50.5,
     "cambi": 2,
     "linee": [
@@ -18713,10 +18705,10 @@
    },
    "auto": {
     "minuti": 51,
-    "km": 73.7
+    "km": 72.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via L. Da Vinci 135, 10095 Grugliasco, Italia": {
    "lat": 45.066774,
@@ -18725,7 +18717,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 63,
+    "minuti": 64,
     "km": 12.6,
     "cambi": 1,
     "linee": [
@@ -18744,7 +18736,7 @@
     "km": 10.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via L. Lanfranco 2 (Ex Via Filadelfia), 10137 Torino, Italia": {
    "lat": 45.0416841,
@@ -18753,16 +18745,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 34,
-    "km": 4.7,
+    "minuti": 38,
+    "km": 5.9,
     "cambi": 1,
     "linee": [
      {
-      "nome": "2",
+      "nome": "2014",
       "tipo": "BUS"
      },
      {
-      "nome": "62",
+      "nome": "17",
       "tipo": "BUS"
      }
     ]
@@ -18772,7 +18764,7 @@
     "km": 4.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lago S.Michele 9/E, 10015 Ivrea, Italia": {
    "lat": 45.4736291,
@@ -18781,7 +18773,7 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 112,
+    "minuti": 114,
     "km": 66.3,
     "cambi": 1,
     "linee": [
@@ -18796,11 +18788,11 @@
     ]
    },
    "auto": {
-    "minuti": 59,
+    "minuti": 60,
     "km": 85.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lancia 140, 10141 Torino, Italia": {
    "lat": 45.0631972,
@@ -18809,7 +18801,7 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 45,
+    "minuti": 44,
     "km": 7.6,
     "cambi": 0,
     "linee": [
@@ -18820,11 +18812,11 @@
     ]
    },
    "auto": {
-    "minuti": 16,
+    "minuti": 17,
     "km": 7.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lanzo 28, 10148 Torino, Italia": {
    "lat": 45.1091963,
@@ -18833,26 +18825,22 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 52,
-    "km": 12.4,
-    "cambi": 1,
+    "minuti": 65,
+    "km": 12.7,
+    "cambi": 0,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
-     },
-     {
-      "nome": "226",
+      "nome": "2",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 29,
+    "minuti": 30,
     "km": 12.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lanzo, 10022 Carmagnola, Italia": {
    "lat": 44.8547965,
@@ -18861,12 +18849,16 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 49,
-    "km": 22.9,
-    "cambi": 0,
+    "minuti": 44,
+    "km": 26.5,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "259A",
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "2073",
       "tipo": "BUS"
      }
     ]
@@ -18876,7 +18868,7 @@
     "km": 23.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lazzaretti 12, 10023 Chieri, Italia": {
    "lat": 45.0080621,
@@ -18885,7 +18877,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 48,
+    "minuti": 44,
     "km": 19.4,
     "cambi": 1,
     "linee": [
@@ -18900,11 +18892,11 @@
     ]
    },
    "auto": {
-    "minuti": 22,
-    "km": 21.6
+    "minuti": 23,
+    "km": 22.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Le Chiuse 80, 10144 Torino, Italia": {
    "lat": 45.0810713,
@@ -18924,11 +18916,11 @@
     ]
    },
    "auto": {
-    "minuti": 23,
+    "minuti": 24,
     "km": 9.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Le Maire 20, 10086 Rivarolo Canavese, Italia": {
    "lat": 45.3276189,
@@ -18952,7 +18944,7 @@
     "km": 67.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Le Maire N. 24, 10086 Rivarolo Canavese, Italia": {
    "lat": 45.3287196,
@@ -18976,7 +18968,7 @@
     "km": 67.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lemie 48, 10149 Torino, Italia": {
    "lat": 45.0961401,
@@ -18985,7 +18977,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 48,
+    "minuti": 49,
     "km": 11.0,
     "cambi": 1,
     "linee": [
@@ -18994,17 +18986,17 @@
       "tipo": "SUBWAY"
      },
      {
-      "nome": "72/",
+      "nome": "72",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 28,
-    "km": 11.1
+    "minuti": 29,
+    "km": 11.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Leonardo Da Vinci 135, 10095 Grugliasco, Italia": {
    "lat": 45.066774,
@@ -19013,7 +19005,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 63,
+    "minuti": 64,
     "km": 12.6,
     "cambi": 1,
     "linee": [
@@ -19032,7 +19024,7 @@
     "km": 10.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Leoncavallo 61/2, 10154 Torino, Italia": {
    "lat": 45.0883446,
@@ -19041,22 +19033,26 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 54,
-    "km": 10.2,
-    "cambi": 0,
+    "minuti": 51,
+    "km": 9.4,
+    "cambi": 1,
     "linee": [
      {
       "nome": "18",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "3166",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 25,
+    "minuti": 27,
     "km": 10.2
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Leopardi 8, 10040 Rivalta Di Torino, Italia": {
    "lat": 45.0103483,
@@ -19066,11 +19062,11 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 58,
-    "km": 12.8,
+    "km": 13.3,
     "cambi": 1,
     "linee": [
      {
-      "nome": "2",
+      "nome": "74",
       "tipo": "BUS"
      },
      {
@@ -19084,7 +19080,7 @@
     "km": 12.4
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lincoln 1, 10098 Rivoli, Italia": {
    "lat": 45.0803285,
@@ -19093,9 +19089,9 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 68,
-    "km": 21.6,
-    "cambi": 2,
+    "minuti": 66,
+    "km": 20.7,
+    "cambi": 1,
     "linee": [
      {
       "nome": "M1",
@@ -19104,10 +19100,6 @@
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
-     },
-     {
-      "nome": "1432",
-      "tipo": "BUS"
      }
     ]
    },
@@ -19116,7 +19108,7 @@
     "km": 28.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Locana 41, 10080 Sparone, Italia": {
    "lat": 45.4137152,
@@ -19125,17 +19117,13 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 642,
-    "km": 71.4,
-    "cambi": 3,
+    "minuti": 673,
+    "km": 65.6,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "24",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "5135",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "5137",
@@ -19152,7 +19140,7 @@
     "km": 92.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lombardore 10, 10088 Volpiano, Italia": {
    "lat": 45.2050469,
@@ -19161,7 +19149,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 57,
+    "minuti": 58,
     "km": 26.8,
     "cambi": 1,
     "linee": [
@@ -19176,11 +19164,11 @@
     ]
    },
    "auto": {
-    "minuti": 39,
+    "minuti": 40,
     "km": 53.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lombroso, 10093 Collegno, Italia": {
    "lat": 45.0724897,
@@ -19200,11 +19188,11 @@
     ]
    },
    "auto": {
-    "minuti": 22,
+    "minuti": 23,
     "km": 11.0
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lorenzini 4, 10147 Torino, Italia": {
    "lat": 45.0998329,
@@ -19213,7 +19201,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 37,
+    "minuti": 38,
     "km": 11.7,
     "cambi": 1,
     "linee": [
@@ -19228,11 +19216,11 @@
     ]
    },
    "auto": {
-    "minuti": 28,
+    "minuti": 29,
     "km": 11.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Losa 32, 10070 Robassomero, Italia": {
    "lat": 45.19887320000001,
@@ -19260,7 +19248,7 @@
     "km": 49.8
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lossani 13, 10060 Porte, Italia": {
    "lat": 44.8879695,
@@ -19270,19 +19258,15 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 85,
-    "km": 41.7,
-    "cambi": 2,
+    "km": 42.8,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "275",
       "tipo": "BUS"
      }
     ]
@@ -19292,7 +19276,7 @@
     "km": 43.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Luserna Di Rora' 14, 10139 Torino, Italia": {
    "lat": 45.0674302,
@@ -19301,8 +19285,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 41,
-    "km": 8.5,
+    "minuti": 40,
+    "km": 6.9,
     "cambi": 1,
     "linee": [
      {
@@ -19310,7 +19294,7 @@
       "tipo": "SUBWAY"
      },
      {
-      "nome": "33",
+      "nome": "42",
       "tipo": "BUS"
      }
     ]
@@ -19320,7 +19304,7 @@
     "km": 7.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Luserna Di Rora' N. 14, 10139 Torino, Italia": {
    "lat": 45.0674302,
@@ -19329,8 +19313,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 41,
-    "km": 8.5,
+    "minuti": 40,
+    "km": 6.9,
     "cambi": 1,
     "linee": [
      {
@@ -19338,7 +19322,7 @@
       "tipo": "SUBWAY"
      },
      {
-      "nome": "33",
+      "nome": "42",
       "tipo": "BUS"
      }
     ]
@@ -19348,7 +19332,7 @@
     "km": 7.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Lussimpiccolo 36/A, 10141 Torino, Italia": {
    "lat": 45.05615419999999,
@@ -19357,13 +19341,13 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 35,
-    "km": 6.0,
+    "minuti": 30,
+    "km": 6.3,
     "cambi": 1,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "2014",
+      "tipo": "BUS"
      },
      {
       "nome": "66",
@@ -19372,11 +19356,11 @@
     ]
    },
    "auto": {
-    "minuti": 14,
+    "minuti": 15,
     "km": 6.3
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via M. Anglesio 17, 10156 Torino, Italia": {
    "lat": 45.10444890000001,
@@ -19385,26 +19369,26 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 70,
-    "km": 12.5,
+    "minuti": 66,
+    "km": 14.7,
     "cambi": 1,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
-      "nome": "8",
+      "nome": "49",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 29,
+    "minuti": 30,
     "km": 13.9
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Madama Cristina 102, 10126 Torino, Italia": {
    "lat": 45.0473709,
@@ -19414,21 +19398,21 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 18,
-    "km": 3.4,
+    "km": 3.2,
     "cambi": 0,
     "linee": [
      {
-      "nome": "M1",
-      "tipo": "SUBWAY"
+      "nome": "18",
+      "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 9,
+    "minuti": 10,
     "km": 3.1
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Madonna Del Rosario 25, 10019 Strambino, Italia": {
    "lat": 45.3798294,
@@ -19437,26 +19421,30 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 105,
-    "km": 70.8,
-    "cambi": 1,
+    "minuti": 108,
+    "km": 57.3,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "2",
+      "nome": "18",
       "tipo": "BUS"
      },
      {
-      "nome": "265",
-      "tipo": "BUS"
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
    "auto": {
-    "minuti": 49,
+    "minuti": 50,
     "km": 75.7
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Madonna Della Neve 1, 10070 Rocca Canavese, Italia": {
    "lat": 45.30920829999999,
@@ -19465,8 +19453,8 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 110,
-    "km": 40.9,
+    "minuti": 121,
+    "km": 53.8,
     "cambi": 1,
     "linee": [
      {
@@ -19474,17 +19462,17 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "437",
+      "nome": "234",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 54,
+    "minuti": 55,
     "km": 66.6
    },
    "errore": null,
-   "aggiornato": "2026-11-25"
+   "aggiornato": "2026-12-25"
   },
   "Via Madonna Della Neve 30, 10077 San Maurizio Canavese, Italia": {
    "lat": 45.2128558,
