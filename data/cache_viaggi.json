@@ -29511,11 +29511,11 @@
     ]
    },
    "auto": {
-    "minuti": 41,
+    "minuti": 42,
     "km": 51.0
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale IV Novembre 11, 10054 Cesana Torinese, Italia": {
    "lat": 44.95147679999999,
@@ -29525,7 +29525,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 142,
-    "km": 92.8,
+    "km": 92.2,
     "cambi": 2,
     "linee": [
      {
@@ -29537,17 +29537,17 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "285",
+      "nome": "285-275",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 77,
+    "minuti": 78,
     "km": 103.9
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Kennedy 21, 10042 Nichelino, Italia": {
    "lat": 44.9907929,
@@ -29556,8 +29556,8 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 36,
-    "km": 4.7,
+    "minuti": 32,
+    "km": 4.4,
     "cambi": 0,
     "linee": [
      {
@@ -29567,11 +29567,11 @@
     ]
    },
    "auto": {
-    "minuti": 11,
+    "minuti": 12,
     "km": 6.1
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Kennedy 24, 10064 Pinerolo, Italia": {
    "lat": 44.888473,
@@ -29580,7 +29580,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 69,
+    "minuti": 67,
     "km": 37.9,
     "cambi": 1,
     "linee": [
@@ -29599,7 +29599,7 @@
     "km": 36.3
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Kennedy 40, 10042 Nichelino, Italia": {
    "lat": 44.9893406,
@@ -29608,22 +29608,26 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 25,
-    "km": 4.9,
-    "cambi": 0,
+    "minuti": 35,
+    "km": 6.5,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "84",
+      "nome": "81",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "82",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 10,
+    "minuti": 11,
     "km": 5.7
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Liberazione 5, 10015 Ivrea, Italia": {
    "lat": 45.4505615,
@@ -29632,16 +29636,20 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 114,
-    "km": 78.7,
-    "cambi": 1,
+    "minuti": 124,
+    "km": 69.8,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "2",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
       "nome": "265",
+      "tipo": "BUS"
+     },
+     {
+      "nome": "4154",
       "tipo": "BUS"
      }
     ]
@@ -29651,7 +29659,7 @@
     "km": 85.0
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Nuvoli 12, 10098 Rivoli, Italia": {
    "lat": 45.0773,
@@ -29660,16 +29668,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 79,
-    "km": 20.6,
+    "minuti": 87,
+    "km": 19.4,
     "cambi": 1,
     "linee": [
      {
-      "nome": "43",
+      "nome": "2014",
       "tipo": "BUS"
      },
      {
-      "nome": "1432",
+      "nome": "17",
       "tipo": "BUS"
      }
     ]
@@ -29679,7 +29687,7 @@
     "km": 27.8
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Nuvoli 12, 10198 Rivoli, Italia": {
    "lat": 45.0773,
@@ -29688,16 +29696,16 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 79,
-    "km": 20.6,
+    "minuti": 87,
+    "km": 19.4,
     "cambi": 1,
     "linee": [
      {
-      "nome": "43",
+      "nome": "2014",
       "tipo": "BUS"
      },
      {
-      "nome": "1432",
+      "nome": "17",
       "tipo": "BUS"
      }
     ]
@@ -29707,7 +29715,7 @@
     "km": 27.8
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Piave 20, 10036 Settimo Torinese, Italia": {
    "lat": 45.1326478,
@@ -29731,11 +29739,11 @@
     ]
    },
    "auto": {
-    "minuti": 38,
+    "minuti": 39,
     "km": 18.6
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Primo Maggio, 10060 Villar Pellice, Italia": {
    "lat": 44.8216611,
@@ -29744,20 +29752,16 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 91,
-    "km": 45.2,
-    "cambi": 2,
+    "minuti": 94,
+    "km": 43.0,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "284",
+      "nome": "901",
       "tipo": "BUS"
      }
     ]
@@ -29767,7 +29771,7 @@
     "km": 43.1
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Radich 3, 10095 Grugliasco, Italia": {
    "lat": 45.0688969,
@@ -29791,7 +29795,7 @@
     "km": 9.6
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Resistenza 27, 10028 Trofarello, Italia": {
    "lat": 44.9882345,
@@ -29800,12 +29804,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 40,
-    "km": 9.4,
+    "minuti": 39,
+    "km": 9.3,
     "cambi": 0,
     "linee": [
      {
-      "nome": "45",
+      "nome": "45/",
       "tipo": "BUS"
      }
     ]
@@ -29815,7 +29819,7 @@
     "km": 10.2
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Rimembranza 3, 10070 Viù, Italia": {
    "lat": 45.2376029,
@@ -29825,11 +29829,11 @@
    "approssimativo": false,
    "mezzi": null,
    "auto": {
-    "minuti": 66,
+    "minuti": 67,
     "km": 74.6
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Rimembranza 4, 10070 Viù, Italia": {
    "lat": 45.2378823,
@@ -29843,7 +29847,7 @@
     "km": 74.5
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Rimembranza N. 9, 10066 Torre Pellice, Italia": {
    "lat": 44.8221244,
@@ -29852,14 +29856,10 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 107,
-    "km": 50.9,
-    "cambi": 2,
+    "minuti": 112,
+    "km": 50.7,
+    "cambi": 1,
     "linee": [
-     {
-      "nome": "18",
-      "tipo": "BUS"
-     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -29871,11 +29871,11 @@
     ]
    },
    "auto": {
-    "minuti": 51,
+    "minuti": 52,
     "km": 51.2
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Roma 5, 10020 Cambiano, Italia": {
    "lat": 44.9702012,
@@ -29884,22 +29884,22 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 44,
+    "minuti": 43,
     "km": 12.9,
     "cambi": 0,
     "linee": [
      {
-      "nome": "45",
+      "nome": "45/",
       "tipo": "BUS"
      }
     ]
    },
    "auto": {
-    "minuti": 16,
+    "minuti": 17,
     "km": 17.1
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale San Giorio 7, 10098 Rivoli, Italia": {
    "lat": 45.0749803,
@@ -29908,7 +29908,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 63,
+    "minuti": 62,
     "km": 17.4,
     "cambi": 1,
     "linee": [
@@ -29923,11 +29923,11 @@
     ]
    },
    "auto": {
-    "minuti": 22,
+    "minuti": 23,
     "km": 27.0
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Signorini N.11, 10029 Villastellone, Italia": {
    "lat": 44.9195915,
@@ -29936,12 +29936,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 61,
-    "km": 19.6,
+    "minuti": 60,
+    "km": 19.5,
     "cambi": 1,
     "linee": [
      {
-      "nome": "45",
+      "nome": "45/",
       "tipo": "BUS"
      },
      {
@@ -29955,7 +29955,7 @@
     "km": 14.7
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Stazione 7, 10070 Ceres, Italia": {
    "lat": 45.312593,
@@ -29965,7 +29965,7 @@
    "approssimativo": false,
    "mezzi": {
     "minuti": 127,
-    "km": 54.4,
+    "km": 55.0,
     "cambi": 2,
     "linee": [
      {
@@ -29977,7 +29977,7 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "3971",
+      "nome": "BUS",
       "tipo": "BUS"
      }
     ]
@@ -29987,7 +29987,7 @@
     "km": 72.1
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Stazione Sangone 15, 10024 Moncalieri, Italia": {
    "lat": 45.0012845,
@@ -29996,7 +29996,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 25,
+    "minuti": 24,
     "km": 3.9,
     "cambi": 0,
     "linee": [
@@ -30011,7 +30011,7 @@
     "km": 3.3
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Vicolo Bianchetti 17, 10090 San Giorgio Canavese, Italia": {
    "lat": 45.33634319999999,
@@ -30020,9 +30020,9 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 116,
-    "km": 63.9,
-    "cambi": 3,
+    "minuti": 103,
+    "km": 45.7,
+    "cambi": 2,
     "linee": [
      {
       "nome": "18",
@@ -30033,11 +30033,7 @@
       "tipo": "HEAVY_RAIL"
      },
      {
-      "nome": "3316",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "4108",
+      "nome": "3133",
       "tipo": "BUS"
      }
     ]
@@ -30047,7 +30043,7 @@
     "km": 68.0
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Vicolo Caterina Cortina 1, 10070 Levone, Italia": {
    "lat": 45.31746769999999,
@@ -30056,14 +30052,10 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 138,
-    "km": 50.6,
-    "cambi": 2,
+    "minuti": 118,
+    "km": 50.4,
+    "cambi": 1,
     "linee": [
-     {
-      "nome": "18",
-      "tipo": "BUS"
-     },
      {
       "nome": "SFM",
       "tipo": "HEAVY_RAIL"
@@ -30079,7 +30071,7 @@
     "km": 69.4
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Vicolo Cotta 2, 10024 Moncalieri, Italia": {
    "lat": 45.0013495,
@@ -30088,12 +30080,12 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 25,
-    "km": 4.4,
+    "minuti": 30,
+    "km": 4.9,
     "cambi": 0,
     "linee": [
      {
-      "nome": "45/",
+      "nome": "81",
       "tipo": "BUS"
      }
     ]
@@ -30103,7 +30095,7 @@
     "km": 3.9
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Vicolo Cottolengo, 10060 Garzigliana, Italia": {
    "lat": 44.9458682,
@@ -30112,24 +30104,16 @@
    "precisione": "GEOMETRIC_CENTER",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 103,
-    "km": 50.7,
-    "cambi": 3,
+    "minuti": 99,
+    "km": 51.5,
+    "cambi": 1,
     "linee": [
      {
-      "nome": "18",
-      "tipo": "BUS"
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
      },
      {
       "nome": "284",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "275",
-      "tipo": "BUS"
-     },
-     {
-      "nome": "281",
       "tipo": "BUS"
      }
     ]
@@ -30139,7 +30123,7 @@
     "km": 51.5
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Vicolo Peretto 8, 10010 Mercenasco, Italia": {
    "lat": 45.3568656,
@@ -30148,26 +30132,30 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 101,
-    "km": 67.2,
-    "cambi": 1,
+    "minuti": 102,
+    "km": 53.9,
+    "cambi": 2,
     "linee": [
      {
-      "nome": "2",
+      "nome": "18",
       "tipo": "BUS"
      },
      {
-      "nome": "265",
-      "tipo": "BUS"
+      "nome": "RV",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "REG",
+      "tipo": "HEAVY_RAIL"
      }
     ]
    },
    "auto": {
     "minuti": 53,
-    "km": 73.5
+    "km": 78.6
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Vicolo Scuole 1, 10070 Front, Italia": {
    "lat": 45.2794882,
@@ -30176,7 +30164,7 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 93,
+    "minuti": 92,
     "km": 36.1,
     "cambi": 1,
     "linee": [
@@ -30195,7 +30183,7 @@
     "km": 61.9
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Vicolo Scuole 8, 10070 Front, Italia": {
    "lat": 45.2795814,
@@ -30204,7 +30192,7 @@
    "precisione": "RANGE_INTERPOLATED",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 93,
+    "minuti": 92,
     "km": 36.1,
     "cambi": 1,
     "linee": [
@@ -30223,7 +30211,7 @@
     "km": 61.9
    },
    "errore": null,
-   "aggiornato": "2026-11-26"
+   "aggiornato": "2026-12-26"
   },
   "Viale Papa Giovanni XXIII 25, 10098 Rivoli, Italia": {
    "lat": 45.0667896,
