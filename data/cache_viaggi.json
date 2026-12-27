@@ -30220,16 +30220,20 @@
    "precisione": "ROOFTOP",
    "approssimativo": false,
    "mezzi": {
-    "minuti": 99,
-    "km": 24.2,
-    "cambi": 2,
+    "minuti": 91,
+    "km": 24.9,
+    "cambi": 3,
     "linee": [
      {
-      "nome": "2014",
-      "tipo": "BUS"
+      "nome": "M1",
+      "tipo": "SUBWAY"
      },
      {
-      "nome": "17",
+      "nome": "SFM",
+      "tipo": "HEAVY_RAIL"
+     },
+     {
+      "nome": "1432",
       "tipo": "BUS"
      },
      {
@@ -30239,11 +30243,11 @@
     ]
    },
    "auto": {
-    "minuti": 25,
+    "minuti": 26,
     "km": 29.5
    },
    "errore": null,
-   "aggiornato": "2026-11-27"
+   "aggiornato": "2026-12-27"
   },
   "Via San Giorgio, 10090 Sangano, Italia": {
    "lat": 45.0261181,
