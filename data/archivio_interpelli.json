@@ -1,7 +1,7 @@
 {
  "_cos_e": "Tutti gli interpelli che questo progetto ha visto sul sito, anche quelli che il sito ha poi cancellato. Lo aggiorna il robot da solo.",
- "aggiornato": "2026-12-31T04:38:21+01:00",
- "quanti": 5550,
+ "aggiornato": "2026-12-31T11:31:15+01:00",
+ "quanti": 5551,
  "interpelli": [
   {
    "id": "bccf8c0a8b29",
@@ -373,6 +373,28 @@
    "stato": "aperto",
    "data_scadenza": "2027-01-07",
    "data_scadenza_testo": "07/01/2027",
+   "note_cancellazione": "",
+   "data_cancellazione": null,
+   "scaduto": false
+  },
+  {
+   "id": "66446372fd51",
+   "codice_scuola": "TOIC8AX00R",
+   "scuola": "I.C. I SAN MAURO TORINESE",
+   "classe": "EEEE",
+   "classe_nome": "Primaria",
+   "settore": "infanzia_primaria",
+   "sostegno": false,
+   "tipo_cattedra": "Interna",
+   "ore_spezzone": null,
+   "corso": "Diurno",
+   "durata": "Supplenza Temporanea fino al 2027-06-10",
+   "durata_tipo": "temporanea",
+   "data_interpello": "2026-12-31",
+   "data_interpello_testo": "31.12.2026",
+   "stato": "aperto",
+   "data_scadenza": "2027-01-04",
+   "data_scadenza_testo": "04/01/2027",
    "note_cancellazione": "",
    "data_cancellazione": null,
    "scaduto": false
